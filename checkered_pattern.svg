@@ -1,0 +1,10 @@
+<svg width="512" height="512" xmlns="http://www.w3.org/2000/svg">
+  <!-- Define the checkered pattern -->
+  <!-- Top row: White | Black -->
+  <rect x="0" y="0" width="256" height="256" fill="#FFFFFF"/>
+  <rect x="256" y="0" width="256" height="256" fill="#000000"/>
+  
+  <!-- Bottom row: Black | White -->
+  <rect x="0" y="256" width="256" height="256" fill="#000000"/>
+  <rect x="256" y="256" width="256" height="256" fill="#FFFFFF"/>
+</svg>

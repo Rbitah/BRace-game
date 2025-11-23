@@ -1,0 +1,24 @@
+[gd_scene load_steps=5 format=3 uid="uid://ck1e12w0xn026"]
+
+[ext_resource type="Script" uid="uid://ccgd5ogfy8nk8" path="res://scripts/cars/playercar.gd" id="1_fl5l8"]
+[ext_resource type="Script" uid="uid://ri6qh8xo3o3a" path="res://scripts/cars/camera_3d.gd" id="2_66x1h"]
+[ext_resource type="PackedScene" uid="uid://crv288plnp644" path="res://assets/playerCars/hatchback-sports.glb" id="3_hrmyc"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_5w8ge"]
+size = Vector3(1, 1.1600952, 2.826294)
+
+[node name="HatchBackSports" type="CharacterBody3D"]
+script = ExtResource("1_fl5l8")
+acceleration = 130.0
+max_speed = 90.0
+
+[node name="Camera3D" type="Camera3D" parent="."]
+transform = Transform3D(-1, 7.5710346e-08, -4.37114e-08, 6.181724e-08, 0.96592593, 0.2588189, 6.181723e-08, 0.2588189, -0.96592593, 0.043973923, 4.681843, -11.929123)
+fov = 40.8
+script = ExtResource("2_66x1h")
+
+[node name="hatchback-sports" parent="." instance=ExtResource("3_hrmyc")]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.46670532, -0.06542969)
+shape = SubResource("BoxShape3D_5w8ge")

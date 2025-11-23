@@ -1,0 +1,366 @@
+[gd_scene load_steps=23 format=3 uid="uid://1uem0lk8hecm"]
+
+[ext_resource type="Script" uid="uid://d3uxvlghwrgdo" path="res://scenes/buildings/complete_city_two.gd" id="1_eb31y"]
+[ext_resource type="Script" uid="uid://hj1px5ylecfk" path="res://scripts/game/RaceUI.gd" id="3_2leeh"]
+[ext_resource type="Script" uid="uid://rmxv4c5a6h6f" path="res://scripts/game/countdown_label.gd" id="4_qtsjn"]
+[ext_resource type="PackedScene" uid="uid://b74yvifv747is" path="res://scenes/vehicles/suv.tscn" id="5_qtsjn"]
+[ext_resource type="PackedScene" uid="uid://kk10nus73ma" path="res://scenes/game/game_controls.tscn" id="6_vc2p6"]
+[ext_resource type="Script" uid="uid://c7kmu4rmb4jtc" path="res://scripts/game/LapTrigger.gd" id="7_caeb2"]
+[ext_resource type="Texture2D" uid="uid://dvrahjpl1xn5o" path="res://checkered_pattern.svg" id="8_eb31y"]
+[ext_resource type="AudioStream" uid="uid://bper7sh00sw8j" path="res://assets/sound/09_LOOP_Daily_Chores_by_Florian_Stracker.wav" id="10_3wu3b"]
+[ext_resource type="PackedScene" uid="uid://0ckdej1gti0c" path="res://scenes/roads/city_two_roads.tscn" id="10_eb31y"]
+[ext_resource type="PackedScene" uid="uid://4au8i1vdskla" path="res://scenes/floor/city_final_two.tscn" id="10_ov64u"]
+[ext_resource type="PackedScene" uid="uid://wseuddeyqnff" path="res://scenes/buildings/another_city.tscn" id="10_pbkii"]
+[ext_resource type="PackedScene" uid="uid://cmtvba8gs8i02" path="res://scenes/aicars/ai_car_race_three.tscn" id="11_ccxw7"]
+[ext_resource type="PackedScene" uid="uid://ckcgs2ip1xosm" path="res://scenes/aicars/ai_car_race_two.tscn" id="12_pbkii"]
+[ext_resource type="PackedScene" uid="uid://dv80lipshh43b" path="res://scenes/aicars/aicar_new.tscn" id="13_0h563"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_j7ijd"]
+bg_color = Color(0.08, 0.1, 0.18, 0.95)
+border_width_left = 4
+border_width_top = 4
+border_width_right = 4
+border_width_bottom = 4
+border_color = Color(0.2, 0.4, 0.8, 1)
+corner_radius_top_left = 15
+corner_radius_top_right = 15
+corner_radius_bottom_right = 15
+corner_radius_bottom_left = 15
+shadow_size = 10
+shadow_offset = Vector2(0, 5)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_buq7r"]
+bg_color = Color(0.15, 0.2, 0.35, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.2, 0.4, 0.8, 0.7)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_vc2p6"]
+bg_color = Color(0.2, 0.4, 0.8, 0.4)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.2, 0.4, 0.8, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_caeb2"]
+bg_color = Color(0.2, 0.3, 0.45, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.2, 0.4, 0.8, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_3wu3b"]
+size = Vector3(116.13455, 5, 2)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_o5ku4"]
+albedo_texture = ExtResource("8_eb31y")
+uv1_scale = Vector3(2, 4, 2)
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_ov64u"]
+material = SubResource("StandardMaterial3D_o5ku4")
+size = Vector2(3, 13)
+
+[sub_resource type="Curve3D" id="Curve3D_eb31y"]
+closed = true
+_data = {
+"points": PackedVector3Array(0, 0, 0, 0, 0, 0, 0.9683504, 0, 121.53201, 0, 0, 0, 0, 0, 0, -1.0067587, 0, 121.64175, 0, 0, 0, 0, 0, 0, -3.4207811, 0, 121.56859, 0, 0, 0, 0, 0, 0, -7.6636076, 0, 121.49544, 0, 0, 0, 0, 0, 0, -16.039532, 0, 121.42229, 0, 0, 0, 0, 0, 0, -18.892466, 0, 122.88533, 0, 0, 0, 0, 0, 0, -20.815674, 0.6883545, 124.171875, 0, 0, 0, 0, 0, 0, -21.904785, 0.43200684, 127.56976, 0, 0, 0, 0, 0, 0, -21.794434, 0.37451172, 134.45209, 0, 0, 0, 0, 0, 0, -21.746704, 0.4169922, 141.91644, 0, 0, 0, 0, 0, 0, -21.713257, 0.23779297, 148.25244, 0, 0, 0, 0, 0, 0, -21.452766, 0, 153.40018, 0, 0, 0, 0, 0, 0, -21.53173, 0, 159.79634, 0, 0, 0, 0, 0, 0, -21.32227, 0, 163.65279, 0, 0, 0, 0, 0, 0, -21.559162, 0, 169.10136, 0, 0, 0, 0, 0, 0, -21.401234, 0, 175.8134, 0, 0, 0, 0, 0, 0, -21.32227, 0, 184.02576, 0, 0, 0, 0, 0, 0, -21.457321, 0, 189.2528, 0, 0, 0, 0, 0, 0, -21.457321, 0, 194.2276, 0, 0, 0, 0, 0, 0, -21.457321, 0, 198.88654, 0, 0, 0, 0, 0, 0, -21.465092, 0, 202.61751, 0, 0, 0, 0, 0, 0, -21.307156, 0, 205.93404, 0, 0, 0, 0, 0, 0, -21.228195, 0, 209.4085, 0, 0, 0, 0, 0, 0, -20.596474, 0, 211.4616, 0, 0, 0, 0, 0, 0, -19.727856, 0, 212.96193, 0, 0, 0, 0, 0, 0, -17.990627, 0, 213.83054, 0, 0, 0, 0, 0, 0, -16.648224, 0, 213.83054, 0, 0, 0, 0, 0, 0, -14.989956, 0, 214.06744, 0, 0, 0, 0, 0, 0, -10.252052, 0, 214.3833, 0, 0, 0, 0, 0, 0, -5.4351845, 0, 214.22537, 0, 0, 0, 0, 0, 0, -2.7503738, 0, 214.14641, 0, 0, 0, 0, 0, 0, 0.16077137, 0, 214.15056, 0, 0, 0, 0, 0, 0, 4.109025, 0, 214.22952, 0, 0, 0, 0, 0, 0, 7.4255533, 0, 214.22952, 0, 0, 0, 0, 0, 0, 12.953111, 0, 214.38745, 0, 0, 0, 0, 0, 0, 16.837858, 0, 214.18175, 0, 0, 0, 0, 0, 0, 21.970587, 0, 214.10278, 0, 0, 0, 0, 0, 0, 27.656069, 0, 214.26071, 0, 0, 0, 0, 0, 0, 33.420517, 0, 214.18175, 0, 0, 0, 0, 0, 0, 38.553246, 0, 214.18175, 0, 0, 0, 0, 0, 0, 44.712517, 0, 214.26071, 0, 0, 0, 0, 0, 0, 48.443714, 0, 214.1077, 0, 0, 0, 0, 0, 0, 51.918175, 0, 213.94977, 0, 0, 0, 0, 0, 0, 57.12987, 0, 214.02873, 0, 0, 0, 0, 0, 0, 64.15776, 0, 214.02873, 0, 0, 0, 0, 0, 0, 72.133224, 0, 214.1077, 0, 0, 0, 0, 0, 0, 79.71387, 0, 213.94977, 0, 0, 0, 0, 0, 0, 87.51816, 0, 214.10004, 0, 0, 0, 0, 0, 0, 95.809494, 0, 214.02107, 0, 0, 0, 0, 0, 0, 103.4691, 0, 214.179, 0, 0, 0, 0, 0, 0, 111.83939, 0, 214.10004, 0, 0, 0, 0, 0, 0, 119.814865, 0, 213.86314, 0, 0, 0, 0, 0, 0, 128.26413, 0, 214.25797, 0, 0, 0, 0, 0, 0, 135.70923, 0, 213.98843, 0, 0, 0, 0, 0, 0, 144.00055, 0, 213.90945, 0, 0, 0, 0, 0, 0, 151.8181, 0, 213.90945, 0, 0, 0, 0, 0, 0, 160.26735, 0, 214.30429, 0, 0, 0, 0, 0, 0, 168.47972, 0, 213.98843, 0, 0, 0, 0, 0, 0, 175.55742, 0, 214.19676, 0, 0, 0, 0, 0, 0, 183.84875, 0, 214.1178, 0, 0, 0, 0, 0, 0, 191.66629, 0, 214.1178, 0, 0, 0, 0, 0, 0, 200.03658, 0, 213.95987, 0, 0, 0, 0, 0, 0, 208.09102, 0, 214.27573, 0, 0, 0, 0, 0, 0, 216.06648, 0, 213.95987, 0, 0, 0, 0, 0, 0, 224.35782, 0, 214.1178, 0, 0, 0, 0, 0, 0, 231.78053, 0, 214.03883, 0, 0, 0, 0, 0, 0, 240.36299, 0, 214.14253, 0, 0, 0, 0, 0, 0, 247.00429, 0, 214.14253, 0, 0, 0, 0, 0, 0, 253.14436, 0, 214.39314, 0, 0, 0, 0, 0, 0, 258.15668, 0, 214.26784, 0, 0, 0, 0, 0, 0, 263.92084, 0, 214.14253, 0, 0, 0, 0, 0, 0, 267.05353, 0, 214.26784, 0, 0, 0, 0, 0, 0, 270.0609, 0, 213.14006, 0, 0, 0, 0, 0, 0, 272.19113, 0, 211.63638, 0, 0, 0, 0, 0, 0, 273.4442, 0, 208.87961, 0, 0, 0, 0, 0, 0, 272.94296, 0, 205.371, 0, 0, 0, 0, 0, 0, 273.4442, 0, 199.85745, 0, 0, 0, 0, 0, 0, 273.0683, 0, 191.58716, 0, 0, 0, 0, 0, 0, 273.0934, 0, 183.95071, 0, 0, 0, 0, 0, 0, 273.0934, 0, 175.4298, 0, 0, 0, 0, 0, 0, 272.9681, 0, 166.78357, 0, 0, 0, 0, 0, 0, 273.0934, 0, 157.00957, 0, 0, 0, 0, 0, 0, 273.84528, 0, 150.11765, 0, 0, 0, 0, 0, 0, 273.4694, 0, 143.53864, 0, 0, 0, 0, 0, 0, 273.5947, 0, 135.26833, 0, 0, 0, 0, 0, 0, 272.96817, 0, 126.998024, 0, 0, 0, 0, 0, 0, 273.72, 0, 119.73018, 0, 0, 0, 0, 0, 0, 273.3441, 0, 111.083954, 0, 0, 0, 0, 0, 0, 273.27213, 0, 103.56865, 0, 0, 0, 0, 0, 0, 273.52277, 0, 95.54896, 0, 0, 0, 0, 0, 0, 273.27213, 0, 88.90765, 0, 0, 0, 0, 0, 0, 273.64807, 0, 86.52681, 0, 0, 0, 0, 0, 0, 272.8962, 0, 84.02066, 0, 0, 0, 0, 0, 0, 271.76843, 0, 82.39166, 0, 0, 0, 0, 0, 0, 269.5129, 0, 80.63735, 0, 0, 0, 0, 0, 0, 267.13208, 0, 80.01081, 0, 0, 0, 0, 0, 0, 262.621, 0, 79.63489, 0, 0, 0, 0, 0, 0, 248.34666, 0, 80.033226, 0, 0, 0, 0, 0, 0, 218.51953, 0, 79.43668, 0, 0, 0, 0, 0, 0, 190.48203, 0, 79.23783, 0, 0, 0, 0, 0, 0, 174.22092, 0, 79.65334, 0, 0, 0, 0, 0, 0, 165.86931, 0, 80.24989, 0, 0, 0, 0, 0, 0, 159.10849, 0, 80.05104, 0, 0, 0, 0, 0, 0, 152.54652, 0, 80.05104, 0, 0, 0, 0, 0, 0, 145.38802, 0, 80.05104, 0, 0, 0, 0, 0, 0, 140.81451, 0, 79.65334, 0, 0, 0, 0, 0, 0, 137.23526, 0, 79.65334, 0, 0, 0, 0, 0, 0, 134.0537, 0, 79.852196, 0, 0, 0, 0, 0, 0, 131.66753, 0, 78.857956, 0, 0, 0, 0, 0, 0, 128.88367, 0, 75.07985, 0, 0, 0, 0, 0, 0, 128.68481, 0, 70.30751, 0, 0, 0, 0, 0, 0, 129.28136, 0, 66.131714, 0, 0, 0, 0, 0, 0, 129.28136, 0, 60.166283, 0, 0, 0, 0, 0, 0, 128.48596, 0, 55.59279, 0, 0, 0, 0, 0, 0, 128.88367, 0, 52.41123, 0, 0, 0, 0, 0, 0, 128.84566, 0, 47.88278, 0, 0, 0, 0, 0, 0, 129.0445, 0, 42.1162, 0, 0, 0, 0, 0, 0, 129.24335, 0, 34.162296, 0, 0, 0, 0, 0, 0, 129.0445, 0, 26.606087, 0, 0, 0, 0, 0, 0, 129.24335, 0, 19.447575, 0, 0, 0, 0, 0, 0, 128.6468, 0, 11.69252, 0, 0, 0, 0, 0, 0, 129.28726, 0, -1.8106658, 0, 0, 0, 0, 0, 0, 128.6907, 0, -18.315014, 0, 0, 0, 0, 0, 0, 129.28726, 0, -38.398617, 0, 0, 0, 0, 0, 0, 129.08841, 0, -47.744457, 0, 0, 0, 0, 0, 0, 128.024, 0, -65.00308, 0, 0, 0, 0, 0, 0, 128.024, 0, -82.41996, 0, 0, 0, 0, 0, 0, 128.024, 0, -107.17026, 0, 0, 0, 0, 0, 0, 129.03653, 0, -120.497795, 0, 0, 0, 0, 0, 0, 129.18109, 0, -136.11021, 0, 0, 0, 0, 0, 0, 128.89197, 0, -151.72264, 0, 0, 0, 0, 0, 0, 129.03653, 0, -160.54076, 0, 0, 0, 0, 0, 0, 128.89197, 0, -169.06976, 0, 0, 0, 0, 0, 0, 129.40872, 0, -176.40433, 0, 0, 0, 0, 0, 0, 129.26416, 0, -179.15096, 0, 0, 0, 0, 0, 0, 128.97504, 0, -181.60847, 0, 0, 0, 0, 0, 0, 127.38489, 0, -184.21054, 0, 0, 0, 0, 0, 0, 123.48178, 0, -185.80069, 0, 0, 0, 0, 0, 0, 116.97661, 0, -186.23438, 0, 0, 0, 0, 0, 0, 110.32687, 0, -186.23438, 0, 0, 0, 0, 0, 0, 104.39994, 0, -185.51157, 0, 0, 0, 0, 0, 0, 92.93112, 0, -185.77655, 0, 0, 0, 0, 0, 0, 79.48709, 0, -185.63199, 0, 0, 0, 0, 0, 0, 64.163795, 0, -186.06566, 0, 0, 0, 0, 0, 0, 47.539463, 0, -186.06566, 0, 0, 0, 0, 0, 0, 38.1431, 0, -185.92111, 0, 0, 0, 0, 0, 0, 23.635685, 0, -185.78549, 0, 0, 0, 0, 0, 0, 7.73415, 0, -185.64093, 0, 0, 0, 0, 0, 0, -8.8901825, 0, -186.07462, 0, 0, 0, 0, 0, 0, -21.900532, 0, -186.07462, 0, 0, 0, 0, 0, 0, -35.778236, 0, -185.93005, 0, 0, 0, 0, 0, 0, -50.25366, 0, -185.53748, 0, 0, 0, 0, 0, 0, -59.505463, 0, -185.97116, 0, 0, 0, 0, 0, 0, -64.42049, 0, -185.68204, 0, 0, 0, 0, 0, 0, -69.62462, 0, -185.39291, 0, 0, 0, 0, 0, 0, -75.11788, 0, -185.8266, 0, 0, 0, 0, 0, 0, -77.86452, 0, -185.8266, 0, 0, 0, 0, 0, 0, -80.611145, 0, -185.39291, 0, 0, 0, 0, 0, 0, -82.77953, 0, -184.381, 0, 0, 0, 0, 0, 0, -84.514244, 0, -181.4898, 0, 0, 0, 0, 0, 0, -85.09248, 0, -177.73126, 0, 0, 0, 0, 0, 0, -84.94792, 0, -174.11728, 0, 0, 0, 0, 0, 0, -85.09577, 0, -157.41348, 0, 0, 0, 0, 0, 0, -85.52945, 0, -146.28241, 0, 0, 0, 0, 0, 0, -85.09577, 0, -133.99486, 0, 0, 0, 0, 0, 0, -84.95121, 0, -120.69539, 0, 0, 0, 0, 0, 0, -84.91945, 0, -82.26895, 0, 0, 0, 0, 0, 0, -85.14634, 0, -58.67268, 0, 0, 0, 0, 0, 0, -85.161385, 0, -26.93064, 0, 0, 0, 0, 0, 0, -85.161385, 0, -16.493822, 0, 0, 0, 0, 0, 0, -85.161385, 0, -9.687202, 0, 0, 0, 0, 0, 0, -84.934494, 0, -4.6956863, 0, 0, 0, 0, 0, 0, -82.43873, 0, -1.9730413, 0, 0, 0, 0, 0, 0, -79.03543, 0, 0.06894702, 0, 0, 0, 0, 0, 0, -76.312775, 0, 0.06894702, 0, 0, 0, 0, 0, 0, -71.32126, 0, 0.06894702, 0, 0, 0, 0, 0, 0, -67.0104, 0, -0.3848303, 0, 0, 0, 0, 0, 0, -57.481125, 0, -0.15794355, 0, 0, 0, 0, 0, 0, -43.18724, 0, -0.3848303, 0, 0, 0, 0, 0, 0, -32.97731, 0, -0.3848303, 0, 0, 0, 0, 0, 0, -19.106617, 0, -0.6089018, 0, 0, 0, 0, 0, 0, -10.938675, 0, -0.15512905, 0, 0, 0, 0, 0, 0, 2.2207832, 0, 0.5255355, 0, 0, 0, 0, 0, 0, 13.111378, 0, 0.07175735, 0, 0, 0, 0, 0, 0, 25.817059, 0, -0.15512905, 0, 0, 0, 0, 0, 0, 27.63216, 0, 1.4330812, 0, 0, 0, 0, 0, 0, 29.674145, 0, 4.382615, 0, 0, 0, 0, 0, 0, 30.808582, 0, 8.920364, 0, 0, 0, 0, 0, 0, 30.127926, 0, 15.273205, 0, 0, 0, 0, 0, 0, 29.674145, 0, 23.89492, 0, 0, 0, 0, 0, 0, 30.162329, 0, 37.77984, 0, 0, 0, 0, 0, 0, 29.708548, 0, 56.611477, 0, 0, 0, 0, 0, 0, 29.935438, 0, 71.586044, 0, 0, 0, 0, 0, 0, 29.920057, 0, 99.95704, 0, 0, 0, 0, 0, 0, 30.183617, 0, 108.958084, 0, 0, 0, 0, 0, 0, 30.183617, 0, 110.30934, 0, 0, 0, 0, 0, 0, 30.183617, 0, 112.492134, 0, 0, 0, 0, 0, 0, 30.391499, 0, 114.88281, 0, 0, 0, 0, 0, 0, 30.391499, 0, 116.33801, 0, 0, 0, 0, 0, 0, 28.936302, 0, 118.72869, 0, 0, 0, 0, 0, 0, 28.00082, 0, 120.287834, 0, 0, 0, 0, 0, 0, 26.02591, 0, 120.91149, 0, 0, 0, 0, 0, 0, 23.427345, 0, 121.74303, 0, 0, 0, 0, 0, 0, 21.036663, 0, 121.639084, 0, 0, 0, 0, 0, 0, 14.592224, 0, 121.53514, 0, 0, 0, 0, 0, 0, 8.979321, 0, 121.53514, 0, 0, 0, 0, 0, 0, 3.9900742, 0, 121.22331),
+"tilts": PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+}
+point_count = 207
+
+[node name="CompleteCityTwo" type="Node3D"]
+script = ExtResource("1_eb31y")
+
+[node name="CityTwoRoads" parent="." instance=ExtResource("10_eb31y")]
+
+[node name="RaceUI" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("3_2leeh")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="RaceUI"]
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_bottom = 200.0
+grow_horizontal = 2
+alignment = 1
+
+[node name="VBoxContainer" type="VBoxContainer" parent="RaceUI/HBoxContainer"]
+layout_mode = 2
+
+[node name="SpeedPanel" type="PanelContainer" parent="RaceUI/HBoxContainer/VBoxContainer"]
+custom_minimum_size = Vector2(250, 100)
+layout_mode = 2
+
+[node name="SpeedLabel" type="Label" parent="RaceUI/HBoxContainer/VBoxContainer/SpeedPanel"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 0, 1)
+theme_override_font_sizes/font_size = 48
+text = "0 KM/H"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="VBoxContainer4" type="VBoxContainer" parent="RaceUI/HBoxContainer"]
+layout_mode = 2
+
+[node name="GameTime" type="PanelContainer" parent="RaceUI/HBoxContainer/VBoxContainer4"]
+custom_minimum_size = Vector2(250, 100)
+layout_mode = 2
+
+[node name="ElapsedTime" type="Label" parent="RaceUI/HBoxContainer/VBoxContainer4/GameTime"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 0, 1)
+theme_override_font_sizes/font_size = 48
+text = "00:00"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="VBoxContainer2" type="VBoxContainer" parent="RaceUI/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 8
+
+[node name="LapPanel" type="PanelContainer" parent="RaceUI/HBoxContainer/VBoxContainer2"]
+custom_minimum_size = Vector2(300, 100)
+layout_mode = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="RaceUI/HBoxContainer/VBoxContainer2/LapPanel"]
+layout_mode = 2
+
+[node name="LapLabel" type="Label" parent="RaceUI/HBoxContainer/VBoxContainer2/LapPanel"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 1, 1, 1)
+theme_override_font_sizes/font_size = 32
+text = "Lap 1 / 3"
+horizontal_alignment = 1
+
+[node name="LapTimeLabel" type="Label" parent="RaceUI/HBoxContainer/VBoxContainer2/LapPanel"]
+visible = false
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 24
+text = "Time: 00:00:00"
+horizontal_alignment = 1
+
+[node name="VBoxContainer3" type="VBoxContainer" parent="RaceUI/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 8
+
+[node name="PositionPanel" type="PanelContainer" parent="RaceUI/HBoxContainer/VBoxContainer3"]
+custom_minimum_size = Vector2(250, 100)
+layout_mode = 2
+
+[node name="PositionLabel" type="Label" parent="RaceUI/HBoxContainer/VBoxContainer3/PositionPanel"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 1, 0.5, 1)
+theme_override_font_sizes/font_size = 48
+text = "1st / 5"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="GameOverPanel" type="PanelContainer" parent="RaceUI"]
+visible = false
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -300.0
+offset_top = -220.0
+offset_right = 300.0
+offset_bottom = 220.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_j7ijd")
+
+[node name="MarginContainer" type="MarginContainer" parent="RaceUI/GameOverPanel"]
+layout_mode = 2
+theme_override_constants/margin_left = 30
+theme_override_constants/margin_top = 30
+theme_override_constants/margin_right = 30
+theme_override_constants/margin_bottom = 30
+
+[node name="VBoxContainer" type="VBoxContainer" parent="RaceUI/GameOverPanel/MarginContainer"]
+layout_mode = 2
+theme_override_constants/separation = 25
+alignment = 1
+
+[node name="TitleLabel" type="Label" parent="RaceUI/GameOverPanel/MarginContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.7, 0.85, 1, 1)
+theme_override_colors/font_shadow_color = Color(0.2, 0.4, 0.8, 0.8)
+theme_override_constants/shadow_offset_x = 2
+theme_override_constants/shadow_offset_y = 2
+theme_override_font_sizes/font_size = 48
+text = "RACE FINISHED!"
+horizontal_alignment = 1
+
+[node name="Divider" type="HSeparator" parent="RaceUI/GameOverPanel/MarginContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_constants/separation = 10
+theme_override_styles/separator = SubResource("StyleBoxFlat_buq7r")
+
+[node name="StatsContainer" type="VBoxContainer" parent="RaceUI/GameOverPanel/MarginContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="BestTimeLabel" type="Label" parent="RaceUI/GameOverPanel/MarginContainer/VBoxContainer/StatsContainer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.4, 1, 0.4, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.5)
+theme_override_constants/shadow_offset_x = 1
+theme_override_constants/shadow_offset_y = 1
+theme_override_font_sizes/font_size = 28
+text = "Best Lap: 00:00:00"
+horizontal_alignment = 1
+
+[node name="TotalLapsLabel" type="Label" parent="RaceUI/GameOverPanel/MarginContainer/VBoxContainer/StatsContainer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.8, 0.8, 1, 1)
+theme_override_font_sizes/font_size = 20
+text = "Completed 3 Laps"
+horizontal_alignment = 1
+
+[node name="Spacer" type="Control" parent="RaceUI/GameOverPanel/MarginContainer/VBoxContainer"]
+custom_minimum_size = Vector2(0, 20)
+layout_mode = 2
+
+[node name="ButtonsContainer" type="VBoxContainer" parent="RaceUI/GameOverPanel/MarginContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_constants/separation = 15
+
+[node name="ReplayButton" type="Button" parent="RaceUI/GameOverPanel/MarginContainer/VBoxContainer/ButtonsContainer"]
+custom_minimum_size = Vector2(250, 60)
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_pressed_color = Color(1, 0.84, 0, 1)
+theme_override_colors/font_hover_color = Color(1, 0.84, 0, 1)
+theme_override_font_sizes/font_size = 26
+theme_override_styles/normal = SubResource("StyleBoxFlat_buq7r")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_vc2p6")
+theme_override_styles/hover = SubResource("StyleBoxFlat_caeb2")
+text = "REPLAY"
+
+[node name="BackButton" type="Button" parent="RaceUI/GameOverPanel/MarginContainer/VBoxContainer/ButtonsContainer"]
+custom_minimum_size = Vector2(250, 60)
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_pressed_color = Color(1, 0.84, 0, 1)
+theme_override_colors/font_hover_color = Color(1, 0.84, 0, 1)
+theme_override_font_sizes/font_size = 26
+theme_override_styles/normal = SubResource("StyleBoxFlat_buq7r")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_vc2p6")
+theme_override_styles/hover = SubResource("StyleBoxFlat_caeb2")
+text = "BACK TO MENU"
+
+[node name="CountdownLabel" type="Label" parent="RaceUI"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -200.0
+offset_top = -100.0
+offset_right = 200.0
+offset_bottom = 100.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(1, 0.8, 0.2, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.8)
+theme_override_constants/shadow_offset_x = 4
+theme_override_constants/shadow_offset_y = 4
+theme_override_font_sizes/font_size = 120
+text = "3"
+horizontal_alignment = 1
+vertical_alignment = 1
+script = ExtResource("4_qtsjn")
+
+[node name="SUV" parent="." instance=ExtResource("5_qtsjn")]
+transform = Transform3D(0.9997488, 0, 0.022408139, 0, 1, 0, -0.022408139, 0, 0.9997488, 27.003374, 0.9312391, 113.861206)
+
+[node name="GameControls" parent="." instance=ExtResource("6_vc2p6")]
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="."]
+transform = Transform3D(0.866025, -0.433013, 0.25, 0, 0.5, 0.866025, -0.5, -0.75, 0.433013, 0, 150, 0)
+light_color = Color(1, 0.95, 0.9, 1)
+light_energy = 1.5
+light_indirect_energy = 1.2
+light_angular_distance = 2.0
+light_specular = 0.8
+shadow_enabled = true
+shadow_bias = 0.02
+shadow_blur = 1.5
+directional_shadow_mode = 1
+directional_shadow_blend_splits = true
+directional_shadow_max_distance = 200.0
+
+[node name="FillLight" type="DirectionalLight3D" parent="."]
+transform = Transform3D(-0.707107, -0.5, -0.5, 0, 0.707107, -0.707107, 0.707107, -0.5, -0.5, 0, 50, 0)
+light_color = Color(0.7, 0.8, 1, 1)
+light_energy = 0.4
+light_indirect_energy = 0.3
+light_specular = 0.2
+
+[node name="BackLight" type="DirectionalLight3D" parent="."]
+transform = Transform3D(-0.866025, 0.433013, -0.25, 0, 0.5, 0.866025, 0.5, 0.75, -0.433013, 0, 100, 0)
+light_color = Color(0.8, 0.85, 1, 1)
+light_energy = 0.3
+light_indirect_energy = 0.2
+light_specular = 0.1
+
+[node name="LapTrigger" type="Area3D" parent="."]
+transform = Transform3D(-0.9997488, 0, -0.02240819, 0, 1, 0, 0.02240819, 0, -0.9997488, 21.890915, 0, 112.93219)
+script = ExtResource("7_caeb2")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="LapTrigger"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11.997513, 0, 0)
+shape = SubResource("BoxShape3D_3wu3b")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="LapTrigger"]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -8.839957, 0.149, -0.2560004)
+mesh = SubResource("PlaneMesh_ov64u")
+skeleton = NodePath("../..")
+
+[node name="BackgroundMusic" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("10_3wu3b")
+
+[node name="AnotherCity" parent="." instance=ExtResource("10_pbkii")]
+
+[node name="CityFinalTwo" parent="." instance=ExtResource("10_ov64u")]
+
+[node name="Path3D" type="Path3D" parent="."]
+curve = SubResource("Curve3D_eb31y")
+
+[node name="AiCarRaceThree" parent="." instance=ExtResource("11_ccxw7")]
+transform = Transform3D(0.9997487, 0, 0.022408143, 0, 1, 0, -0.022408143, 0, 0.9997487, 34.389305, 0, 112.92593)
+
+[node name="AiCarRaceTwo" parent="." instance=ExtResource("12_pbkii")]
+transform = Transform3D(0.9997487, 0, 0.022408143, 0, 1, 0, -0.022408143, 0, 0.9997487, 32.552982, 0, 113.47563)
+
+[node name="AICARNew3" parent="." instance=ExtResource("13_0h563")]
+transform = Transform3D(0.9997487, 0, 0.022408143, 0, 1, 0, -0.022408143, 0, 0.9997487, 30.82017, 0, 113.03685)
+
+[node name="AICARNew2" parent="." instance=ExtResource("13_0h563")]
+transform = Transform3D(0.99816334, 0, 0.06057817, 0, 1, 0, -0.06057817, 0, 0.99816334, 28.806374, 0, 113.1378)

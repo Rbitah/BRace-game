@@ -1,0 +1,17 @@
+[gd_scene load_steps=4 format=3 uid="uid://dv80lipshh43b"]
+
+[ext_resource type="PackedScene" uid="uid://cvea6rp3s154w" path="res://assets/playerCars/suv-luxury.glb" id="1_caq4q"]
+[ext_resource type="Script" uid="uid://f4tjf36s1ljx" path="res://scripts/cars/aicar_new.gd" id="1_fvjwo"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_fvjwo"]
+size = Vector3(1.4555664, 1.2627563, 2.8684082)
+
+[node name="AICARNew" type="CharacterBody3D" groups=["ai_cars"]]
+script = ExtResource("1_fvjwo")
+
+[node name="suv-luxury" parent="." instance=ExtResource("1_caq4q")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.024886131, 0, 0.01736784)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.053466797, 0.6529236, 0.0763278)
+shape = SubResource("BoxShape3D_fvjwo")

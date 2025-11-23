@@ -1,0 +1,16 @@
+[gd_scene load_steps=4 format=3 uid="uid://ckcgs2ip1xosm"]
+
+[ext_resource type="Script" uid="uid://f4tjf36s1ljx" path="res://scripts/cars/aicar_new.gd" id="1_o78am"]
+[ext_resource type="PackedScene" uid="uid://ddq60qgvreyfy" path="res://assets/playerCars/van.glb" id="2_o78am"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_vu1bn"]
+size = Vector3(1.3014832, 1.4722137, 2.7213135)
+
+[node name="AiCarRaceTwo" type="CharacterBody3D" groups=["ai_cars"]]
+script = ExtResource("1_o78am")
+
+[node name="van" parent="." instance=ExtResource("2_o78am")]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.003982544, 0.65421134, -0.042541504)
+shape = SubResource("BoxShape3D_vu1bn")

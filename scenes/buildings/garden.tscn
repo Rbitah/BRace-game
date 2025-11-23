@@ -1,0 +1,100 @@
+[gd_scene load_steps=2 format=3 uid="uid://bbuww7t8tdxl6"]
+
+[ext_resource type="PackedScene" uid="uid://bptxbj4tjgkky" path="res://scenes/buildings/city_plants.tscn" id="1_fdmh0"]
+
+[node name="Garden" type="Node3D"]
+
+[node name="CityPlants" parent="." instance=ExtResource("1_fdmh0")]
+
+[node name="CityPlants2" parent="." instance=ExtResource("1_fdmh0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.39951813, 0, 0)
+
+[node name="CityPlants3" parent="." instance=ExtResource("1_fdmh0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.2983689)
+
+[node name="CityPlants4" parent="." instance=ExtResource("1_fdmh0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.39951813, 0, 0.2983689)
+
+[node name="CityPlants5" parent="." instance=ExtResource("1_fdmh0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.792, 0, 0)
+
+[node name="CityPlants6" parent="." instance=ExtResource("1_fdmh0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.187, 0, 0)
+
+[node name="CityPlants7" parent="." instance=ExtResource("1_fdmh0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.792, 0, 0.298)
+
+[node name="CityPlants8" parent="." instance=ExtResource("1_fdmh0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.187, 0, 0.298)
+
+[node name="CityPlants9" parent="." instance=ExtResource("1_fdmh0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.5949569)
+
+[node name="CityPlants10" parent="." instance=ExtResource("1_fdmh0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.39951813, 0, -0.5949569)
+
+[node name="CityPlants11" parent="." instance=ExtResource("1_fdmh0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.29658794)
+
+[node name="CityPlants12" parent="." instance=ExtResource("1_fdmh0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.39951813, 0, -0.29658794)
+
+[node name="CityPlants13" parent="." instance=ExtResource("1_fdmh0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.792, 0, -0.595)
+
+[node name="CityPlants14" parent="." instance=ExtResource("1_fdmh0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.187, 0, -0.595)
+
+[node name="CityPlants15" parent="." instance=ExtResource("1_fdmh0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.792, 0, -0.297)
+
+[node name="CityPlants16" parent="." instance=ExtResource("1_fdmh0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.1869379, 0, -0.29658794)
+
+[node name="CityPlants17" parent="." instance=ExtResource("1_fdmh0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.5712355, 0, 0)
+
+[node name="CityPlants18" parent="." instance=ExtResource("1_fdmh0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.9707537, 0, 0)
+
+[node name="CityPlants19" parent="." instance=ExtResource("1_fdmh0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.5712355, 0, 0.2983689)
+
+[node name="CityPlants20" parent="." instance=ExtResource("1_fdmh0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.9707537, 0, 0.2983689)
+
+[node name="CityPlants21" parent="." instance=ExtResource("1_fdmh0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.3632355, 0, 0)
+
+[node name="CityPlants22" parent="." instance=ExtResource("1_fdmh0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.7582355, 0, 0)
+
+[node name="CityPlants23" parent="." instance=ExtResource("1_fdmh0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.3632355, 0, 0.298)
+
+[node name="CityPlants24" parent="." instance=ExtResource("1_fdmh0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.7582355, 0, 0.298)
+
+[node name="CityPlants25" parent="." instance=ExtResource("1_fdmh0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.5712355, 0, -0.5949569)
+
+[node name="CityPlants26" parent="." instance=ExtResource("1_fdmh0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.9707537, 0, -0.5949569)
+
+[node name="CityPlants27" parent="." instance=ExtResource("1_fdmh0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.5712355, 0, -0.29658794)
+
+[node name="CityPlants28" parent="." instance=ExtResource("1_fdmh0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.9707537, 0, -0.29658794)
+
+[node name="CityPlants29" parent="." instance=ExtResource("1_fdmh0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.3632355, 0, -0.595)
+
+[node name="CityPlants30" parent="." instance=ExtResource("1_fdmh0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.7582355, 0, -0.595)
+
+[node name="CityPlants31" parent="." instance=ExtResource("1_fdmh0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.3632355, 0, -0.297)
+
+[node name="CityPlants32" parent="." instance=ExtResource("1_fdmh0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.7581735, 0, -0.29658794)

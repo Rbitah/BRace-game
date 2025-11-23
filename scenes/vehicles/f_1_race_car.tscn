@@ -1,0 +1,24 @@
+[gd_scene load_steps=5 format=3 uid="uid://dhwmx6kcsolg"]
+
+[ext_resource type="Script" uid="uid://ccgd5ogfy8nk8" path="res://scripts/cars/playercar.gd" id="1_7jnpt"]
+[ext_resource type="Script" uid="uid://ri6qh8xo3o3a" path="res://scripts/cars/camera_3d.gd" id="2_uqe7x"]
+[ext_resource type="PackedScene" uid="uid://cbwovt2a56s3v" path="res://assets/playerCars/race-future.glb" id="3_7jnpt"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_7xptb"]
+size = Vector3(1.1123047, 1, 2)
+
+[node name="F1RaceCar" type="CharacterBody3D"]
+script = ExtResource("1_7jnpt")
+acceleration = 150.0
+max_speed = 100.0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.00048828125, 0.3907776, -0.046783447)
+shape = SubResource("BoxShape3D_7xptb")
+
+[node name="Camera3D" type="Camera3D" parent="."]
+transform = Transform3D(-1, 7.5710346e-08, -4.37114e-08, 6.181724e-08, 0.96592593, 0.2588189, 6.181723e-08, 0.2588189, -0.96592593, 0.043973923, 4.681843, -11.929123)
+fov = 40.8
+script = ExtResource("2_uqe7x")
+
+[node name="race-future" parent="." instance=ExtResource("3_7jnpt")]

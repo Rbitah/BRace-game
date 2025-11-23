@@ -1,0 +1,26 @@
+[gd_scene load_steps=2 format=3 uid="uid://bkuy0dtc2c8bi"]
+
+[ext_resource type="PackedScene" uid="uid://boo4n4omb56yq" path="res://scenes/roads/baseRod/baseRoad/straight_road.tscn" id="1_xvgw4"]
+
+[node name="ExtendedStraghtRoad" type="Node3D"]
+
+[node name="StraightRoad" parent="." instance=ExtResource("1_xvgw4")]
+transform = Transform3D(7, 0, 0, 0, 7, 0, 0, 0, 7, 0, 0, 0)
+
+[node name="StraightRoad4" parent="." instance=ExtResource("1_xvgw4")]
+transform = Transform3D(7, 0, 0, 0, 7, 0, 0, 0, 7, -1.8669887, 0, 0)
+
+[node name="StraightRoad6" parent="." instance=ExtResource("1_xvgw4")]
+transform = Transform3D(7, 0, 0, 0, 7, 0, 0, 0, 7, -2.7649908, 0, 0)
+
+[node name="StraightRoad7" parent="." instance=ExtResource("1_xvgw4")]
+transform = Transform3D(7, 0, 0, 0, 7, 0, 0, 0, 7, -3.6660907, 0, 0)
+
+[node name="StraightRoad2" parent="." instance=ExtResource("1_xvgw4")]
+transform = Transform3D(7, 0, 0, 0, 7, 0, 0, 0, 7, 0.9894201, 0, 0)
+
+[node name="StraightRoad5" parent="." instance=ExtResource("1_xvgw4")]
+transform = Transform3D(7, 0, 0, 0, 7, 0, 0, 0, 7, 1.9282355, 0, 0)
+
+[node name="StraightRoad8" parent="." instance=ExtResource("1_xvgw4")]
+transform = Transform3D(7, 0, 0, 0, 7, 0, 0, 0, 7, 2.8826146, 0, 0)

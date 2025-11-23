@@ -1,0 +1,8 @@
+[gd_scene load_steps=2 format=3 uid="uid://4au8i1vdskla"]
+
+[ext_resource type="PackedScene" uid="uid://csspy2247uocs" path="res://scenes/floor/baseFloor/ground_floor.tscn" id="1_1jo63"]
+
+[node name="CityFinalTwo" type="Node3D"]
+
+[node name="GroundFloor" parent="." instance=ExtResource("1_1jo63")]
+transform = Transform3D(20, 0, 0, 0, 20, 0, 0, 0, 20, -242.24677, 0, -304.29132)

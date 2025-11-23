@@ -1,0 +1,375 @@
+[gd_scene load_steps=11 format=3 uid="uid://cq4s37g4hgscj"]
+
+[ext_resource type="Script" uid="uid://6mdigbw3m4i7" path="res://scripts/menus/SettingsMenu.gd" id="1_1t3ne"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_disabled"]
+bg_color = Color(0.1, 0.12, 0.16, 0.5)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.2, 0.2, 0.3, 0.5)
+corner_radius_top_left = 12
+corner_radius_top_right = 12
+corner_radius_bottom_right = 12
+corner_radius_bottom_left = 12
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_focus"]
+bg_color = Color(0.2, 0.3, 0.5, 0.95)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.6, 0.8, 1, 1)
+corner_radius_top_left = 12
+corner_radius_top_right = 12
+corner_radius_bottom_right = 12
+corner_radius_bottom_left = 12
+shadow_color = Color(0.4, 0.6, 1, 0.6)
+shadow_size = 10
+shadow_offset = Vector2(0, 5)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_hover"]
+bg_color = Color(0.25, 0.35, 0.55, 0.98)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.5, 0.7, 1, 1)
+corner_radius_top_left = 12
+corner_radius_top_right = 12
+corner_radius_bottom_right = 12
+corner_radius_bottom_left = 12
+shadow_color = Color(0.3, 0.5, 0.9, 0.5)
+shadow_size = 12
+shadow_offset = Vector2(0, 6)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_normal"]
+bg_color = Color(0.14, 0.16, 0.22, 0.95)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.4, 0.6, 1, 0.6)
+corner_radius_top_left = 12
+corner_radius_top_right = 12
+corner_radius_bottom_right = 12
+corner_radius_bottom_left = 12
+shadow_color = Color(0, 0, 0, 0.3)
+shadow_size = 8
+shadow_offset = Vector2(0, 4)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_pressed"]
+bg_color = Color(0.2, 0.3, 0.5, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.3, 0.5, 0.8, 1)
+corner_radius_top_left = 12
+corner_radius_top_right = 12
+corner_radius_bottom_right = 12
+corner_radius_bottom_left = 12
+shadow_size = 4
+shadow_offset = Vector2(0, 2)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_panel"]
+bg_color = Color(0.08, 0.1, 0.14, 0.85)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.3, 0.4, 0.6, 0.4)
+corner_radius_top_left = 16
+corner_radius_top_right = 16
+corner_radius_bottom_right = 16
+corner_radius_bottom_left = 16
+shadow_color = Color(0, 0, 0, 0.5)
+shadow_size = 20
+shadow_offset = Vector2(0, 10)
+
+[sub_resource type="Theme" id="Theme_embedded"]
+Button/colors/font_color = Color(0.9, 0.95, 1, 1)
+Button/colors/font_disabled_color = Color(0.5, 0.5, 0.6, 0.5)
+Button/colors/font_focus_color = Color(1, 1, 1, 1)
+Button/colors/font_hover_color = Color(1, 1, 1, 1)
+Button/colors/font_pressed_color = Color(0.95, 0.98, 1, 1)
+Button/font_sizes/font_size = 28
+Button/styles/disabled = SubResource("StyleBoxFlat_disabled")
+Button/styles/focus = SubResource("StyleBoxFlat_focus")
+Button/styles/hover = SubResource("StyleBoxFlat_hover")
+Button/styles/normal = SubResource("StyleBoxFlat_normal")
+Button/styles/pressed = SubResource("StyleBoxFlat_pressed")
+Label/colors/font_color = Color(0.9, 0.95, 1, 1)
+Label/font_sizes/font_size = 18
+Panel/styles/panel = SubResource("StyleBoxFlat_panel")
+
+[sub_resource type="Animation" id="Animation_fade_in"]
+resource_name = "fade_in"
+length = 0.6
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.6),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("MainContainer:position")
+tracks/1/interp = 2
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.6),
+"transitions": PackedFloat32Array(0.5, 1),
+"update": 0,
+"values": [Vector2(0, 60), Vector2(0, 0)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("MainContainer:scale")
+tracks/2/interp = 2
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 0.6),
+"transitions": PackedFloat32Array(0.5, 1),
+"update": 0,
+"values": [Vector2(0.95, 0.95), Vector2(1, 1)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_main"]
+_data = {
+&"fade_in": SubResource("Animation_fade_in")
+}
+
+[node name="SettingsMenu" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = SubResource("Theme_embedded")
+script = ExtResource("1_1t3ne")
+
+[node name="BackgroundLayer" type="Control" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="BaseColor" type="ColorRect" parent="BackgroundLayer"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.0941176, 0.105882, 0.14902, 1)
+
+[node name="TopGradient" type="ColorRect" parent="BackgroundLayer"]
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_bottom = 400.0
+grow_horizontal = 2
+color = Color(0.2, 0.25, 0.4, 0.3)
+
+[node name="BottomGradient" type="ColorRect" parent="BackgroundLayer"]
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -400.0
+grow_horizontal = 2
+grow_vertical = 0
+color = Color(0.15, 0.1, 0.25, 0.3)
+
+[node name="MainContainer" type="CenterContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MainContainer"]
+layout_mode = 2
+theme_override_constants/separation = 40
+
+[node name="TitleContainer" type="PanelContainer" parent="MainContainer/VBoxContainer"]
+custom_minimum_size = Vector2(700, 0)
+layout_mode = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="MainContainer/VBoxContainer/TitleContainer"]
+layout_mode = 2
+theme_override_constants/margin_left = 40
+theme_override_constants/margin_top = 25
+theme_override_constants/margin_right = 40
+theme_override_constants/margin_bottom = 25
+
+[node name="Title" type="Label" parent="MainContainer/VBoxContainer/TitleContainer/MarginContainer"]
+layout_mode = 2
+theme_override_colors/font_shadow_color = Color(0.2, 0.4, 0.8, 0.6)
+theme_override_constants/shadow_offset_x = 0
+theme_override_constants/shadow_offset_y = 3
+theme_override_font_sizes/font_size = 48
+text = "⚙ Settings"
+horizontal_alignment = 1
+
+[node name="SettingsPanel" type="PanelContainer" parent="MainContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="MainContainer/VBoxContainer/SettingsPanel"]
+layout_mode = 2
+theme_override_constants/margin_left = 50
+theme_override_constants/margin_top = 50
+theme_override_constants/margin_right = 50
+theme_override_constants/margin_bottom = 50
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MainContainer/VBoxContainer/SettingsPanel/MarginContainer"]
+layout_mode = 2
+theme_override_constants/separation = 35
+
+[node name="AudioSection" type="VBoxContainer" parent="MainContainer/VBoxContainer/SettingsPanel/MarginContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_constants/separation = 20
+
+[node name="AudioLabel" type="Label" parent="MainContainer/VBoxContainer/SettingsPanel/MarginContainer/VBoxContainer/AudioSection"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.7, 0.85, 1, 1)
+theme_override_font_sizes/font_size = 32
+text = "🔊 Audio"
+
+[node name="MasterVolume" type="HBoxContainer" parent="MainContainer/VBoxContainer/SettingsPanel/MarginContainer/VBoxContainer/AudioSection"]
+layout_mode = 2
+theme_override_constants/separation = 20
+
+[node name="Label" type="Label" parent="MainContainer/VBoxContainer/SettingsPanel/MarginContainer/VBoxContainer/AudioSection/MasterVolume"]
+custom_minimum_size = Vector2(180, 0)
+layout_mode = 2
+theme_override_font_sizes/font_size = 18
+text = "Master Volume:"
+
+[node name="HSlider" type="HSlider" parent="MainContainer/VBoxContainer/SettingsPanel/MarginContainer/VBoxContainer/AudioSection/MasterVolume"]
+custom_minimum_size = Vector2(280, 0)
+layout_mode = 2
+value = 80.0
+
+[node name="ValueLabel" type="Label" parent="MainContainer/VBoxContainer/SettingsPanel/MarginContainer/VBoxContainer/AudioSection/MasterVolume"]
+custom_minimum_size = Vector2(60, 0)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.5, 0.75, 1, 1)
+theme_override_font_sizes/font_size = 18
+text = "80%"
+horizontal_alignment = 2
+
+[node name="MusicVolume" type="HBoxContainer" parent="MainContainer/VBoxContainer/SettingsPanel/MarginContainer/VBoxContainer/AudioSection"]
+layout_mode = 2
+theme_override_constants/separation = 20
+
+[node name="Label" type="Label" parent="MainContainer/VBoxContainer/SettingsPanel/MarginContainer/VBoxContainer/AudioSection/MusicVolume"]
+custom_minimum_size = Vector2(180, 0)
+layout_mode = 2
+theme_override_font_sizes/font_size = 18
+text = "Music Volume:"
+
+[node name="HSlider" type="HSlider" parent="MainContainer/VBoxContainer/SettingsPanel/MarginContainer/VBoxContainer/AudioSection/MusicVolume"]
+custom_minimum_size = Vector2(280, 0)
+layout_mode = 2
+value = 70.0
+
+[node name="ValueLabel" type="Label" parent="MainContainer/VBoxContainer/SettingsPanel/MarginContainer/VBoxContainer/AudioSection/MusicVolume"]
+custom_minimum_size = Vector2(60, 0)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.5, 0.75, 1, 1)
+theme_override_font_sizes/font_size = 18
+text = "70%"
+horizontal_alignment = 2
+
+[node name="SFXVolume" type="HBoxContainer" parent="MainContainer/VBoxContainer/SettingsPanel/MarginContainer/VBoxContainer/AudioSection"]
+layout_mode = 2
+theme_override_constants/separation = 20
+
+[node name="Label" type="Label" parent="MainContainer/VBoxContainer/SettingsPanel/MarginContainer/VBoxContainer/AudioSection/SFXVolume"]
+custom_minimum_size = Vector2(180, 0)
+layout_mode = 2
+theme_override_font_sizes/font_size = 18
+text = "SFX Volume:"
+
+[node name="HSlider" type="HSlider" parent="MainContainer/VBoxContainer/SettingsPanel/MarginContainer/VBoxContainer/AudioSection/SFXVolume"]
+custom_minimum_size = Vector2(280, 0)
+layout_mode = 2
+value = 75.0
+
+[node name="ValueLabel" type="Label" parent="MainContainer/VBoxContainer/SettingsPanel/MarginContainer/VBoxContainer/AudioSection/SFXVolume"]
+custom_minimum_size = Vector2(60, 0)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.5, 0.75, 1, 1)
+theme_override_font_sizes/font_size = 18
+text = "75%"
+horizontal_alignment = 2
+
+[node name="Separator1" type="HSeparator" parent="MainContainer/VBoxContainer/SettingsPanel/MarginContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="VideoSection" type="VBoxContainer" parent="MainContainer/VBoxContainer/SettingsPanel/MarginContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_constants/separation = 20
+
+[node name="VideoLabel" type="Label" parent="MainContainer/VBoxContainer/SettingsPanel/MarginContainer/VBoxContainer/VideoSection"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.7, 0.85, 1, 1)
+theme_override_font_sizes/font_size = 32
+text = "🎮 Video"
+
+[node name="Fullscreen" type="HBoxContainer" parent="MainContainer/VBoxContainer/SettingsPanel/MarginContainer/VBoxContainer/VideoSection"]
+layout_mode = 2
+theme_override_constants/separation = 20
+
+[node name="Label" type="Label" parent="MainContainer/VBoxContainer/SettingsPanel/MarginContainer/VBoxContainer/VideoSection/Fullscreen"]
+custom_minimum_size = Vector2(180, 0)
+layout_mode = 2
+theme_override_font_sizes/font_size = 18
+text = "Fullscreen:"
+
+[node name="CheckButton" type="CheckButton" parent="MainContainer/VBoxContainer/SettingsPanel/MarginContainer/VBoxContainer/VideoSection/Fullscreen"]
+layout_mode = 2
+
+[node name="ButtonsContainer" type="HBoxContainer" parent="MainContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_constants/separation = 25
+alignment = 1
+
+[node name="BackButton" type="Button" parent="MainContainer/VBoxContainer/ButtonsContainer"]
+custom_minimum_size = Vector2(200, 65)
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+text = "Back"
+
+[node name="ApplyButton" type="Button" parent="MainContainer/VBoxContainer/ButtonsContainer"]
+custom_minimum_size = Vector2(200, 65)
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+text = "Apply"
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+libraries = {
+&"": SubResource("AnimationLibrary_main")
+}
+autoplay = "fade_in"
+
+[connection signal="pressed" from="MainContainer/VBoxContainer/ButtonsContainer/BackButton" to="." method="_on_back_button_pressed"]
+[connection signal="pressed" from="MainContainer/VBoxContainer/ButtonsContainer/ApplyButton" to="." method="_on_apply_button_pressed"]

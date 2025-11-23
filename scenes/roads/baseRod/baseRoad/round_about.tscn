@@ -1,0 +1,39 @@
+[gd_scene load_steps=7 format=3 uid="uid://tw08p5vih6t1"]
+
+[ext_resource type="PackedScene" uid="uid://b4mac051c2e3v" path="res://assets/env/kenney_city-kit-roads/road-roundabout.glb" id="1_5efhq"]
+[ext_resource type="PackedScene" uid="uid://bcboiosvvgkuj" path="res://assets/env/kenney_city-kit-roads/road-roundabout-barrier.glb" id="2_b7owk"]
+[ext_resource type="PackedScene" uid="uid://gclk08inynx1" path="res://assets/env/kenney_city-kit-roads/road-end-round.glb" id="3_ynvx4"]
+[ext_resource type="PackedScene" uid="uid://c6gxtsgy2abo7" path="res://assets/env/kenney_city-kit-roads/road-end-round-barrier.glb" id="4_l0wol"]
+[ext_resource type="PackedScene" uid="uid://dl3s4b1ndu58e" path="res://assets/env/kenney_city-kit-roads/road-straight.glb" id="5_axt6c"]
+[ext_resource type="PackedScene" uid="uid://brqce0mhab7r" path="res://assets/env/kenney_city-kit-roads/road-straight-barrier.glb" id="6_j0nxk"]
+
+[node name="RoundAbout" type="Node3D"]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 0, 0, 0)
+
+[node name="road-roundabout2" parent="." instance=ExtResource("1_5efhq")]
+
+[node name="road-roundabout-barrier2" parent="." instance=ExtResource("2_b7owk")]
+
+[node name="road-end-round2" parent="." instance=ExtResource("3_ynvx4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.8182957, 0, 0)
+
+[node name="road-end-round-barrier2" parent="." instance=ExtResource("4_l0wol")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.8182957, 0, 0)
+
+[node name="road-end-round3" parent="." instance=ExtResource("3_ynvx4")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 1.6312461, 0, 0)
+
+[node name="road-end-round-barrier3" parent="." instance=ExtResource("4_l0wol")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 1.6312461, 0, 0)
+
+[node name="road-straight2" parent="." instance=ExtResource("5_axt6c")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, -1.9719994)
+
+[node name="road-straight-barrier2" parent="." instance=ExtResource("6_j0nxk")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, -1.9719994)
+
+[node name="road-straight3" parent="." instance=ExtResource("5_axt6c")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, 1.9511409)
+
+[node name="road-straight-barrier3" parent="." instance=ExtResource("6_j0nxk")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, 1.9511409)

@@ -1,0 +1,13 @@
+[gd_scene load_steps=3 format=3 uid="uid://ddrbfoj2qlln4"]
+
+[ext_resource type="PackedScene" uid="uid://du11i3l4iadp2" path="res://assets/env/kenney_city-kit-roads/road-bend-barrier.glb" id="1_d08k1"]
+[ext_resource type="PackedScene" uid="uid://buwiy4hf7xjkl" path="res://assets/env/kenney_city-kit-roads/road-bend.glb" id="2_jrkfr"]
+
+[node name="BendRoad" type="Node3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.8525624, 0, 0)
+
+[node name="road-bend-barrier2" parent="." instance=ExtResource("1_d08k1")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 0, 0, 2.0082426)
+
+[node name="road-bend2" parent="." instance=ExtResource("2_jrkfr")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 0, 0, 2.0082426)

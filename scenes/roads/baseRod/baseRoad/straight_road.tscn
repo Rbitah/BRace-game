@@ -1,0 +1,12 @@
+[gd_scene load_steps=3 format=3 uid="uid://boo4n4omb56yq"]
+
+[ext_resource type="PackedScene" uid="uid://brqce0mhab7r" path="res://assets/env/kenney_city-kit-roads/road-straight-barrier.glb" id="1_1ykie"]
+[ext_resource type="PackedScene" uid="uid://dl3s4b1ndu58e" path="res://assets/env/kenney_city-kit-roads/road-straight.glb" id="2_8nner"]
+
+[node name="StraightRoad" type="Node3D"]
+
+[node name="road-straight-barrier2" parent="." instance=ExtResource("1_1ykie")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 0, 0, 0)
+
+[node name="road-straight2" parent="." instance=ExtResource("2_8nner")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 0, 0, 0)

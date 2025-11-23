@@ -1,0 +1,52 @@
+[gd_scene load_steps=2 format=3 uid="uid://o7cj0xc0kicd"]
+
+[ext_resource type="PackedScene" uid="uid://csspy2247uocs" path="res://scenes/floor/baseFloor/ground_floor.tscn" id="1_fit48"]
+
+[node name="CompleteFloor" type="Node3D"]
+
+[node name="GroundFloor" parent="." instance=ExtResource("1_fit48")]
+
+[node name="GroundFloor2" parent="." instance=ExtResource("1_fit48")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 28.41481, 0, 0)
+
+[node name="GroundFloor3" parent="." instance=ExtResource("1_fit48")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 56.559128, 0, 0)
+
+[node name="GroundFloor4" parent="." instance=ExtResource("1_fit48")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 86.149055, 0, 0)
+
+[node name="GroundFloor5" parent="." instance=ExtResource("1_fit48")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 26.567802)
+
+[node name="GroundFloor6" parent="." instance=ExtResource("1_fit48")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 28.41481, 0, 26.567802)
+
+[node name="GroundFloor7" parent="." instance=ExtResource("1_fit48")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 56.559128, 0, 26.567802)
+
+[node name="GroundFloor8" parent="." instance=ExtResource("1_fit48")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 86.149055, 0, 26.567802)
+
+[node name="GroundFloor9" parent="." instance=ExtResource("1_fit48")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 59.98008)
+
+[node name="GroundFloor10" parent="." instance=ExtResource("1_fit48")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 28.41481, 0, 59.98008)
+
+[node name="GroundFloor11" parent="." instance=ExtResource("1_fit48")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 56.559128, 0, 59.98008)
+
+[node name="GroundFloor12" parent="." instance=ExtResource("1_fit48")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 86.149055, 0, 59.98008)
+
+[node name="GroundFloor13" parent="." instance=ExtResource("1_fit48")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 93.98008)
+
+[node name="GroundFloor14" parent="." instance=ExtResource("1_fit48")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 28.41481, 0, 93.98008)
+
+[node name="GroundFloor15" parent="." instance=ExtResource("1_fit48")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 56.559128, 0, 93.98008)
+
+[node name="GroundFloor16" parent="." instance=ExtResource("1_fit48")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 86.149055, 0, 93.98008)

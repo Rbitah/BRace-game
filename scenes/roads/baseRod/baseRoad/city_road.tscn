@@ -1,0 +1,53 @@
+[gd_scene load_steps=3 format=3 uid="uid://l031objlowaa"]
+
+[ext_resource type="PackedScene" uid="uid://bkuy0dtc2c8bi" path="res://scenes/roads/baseRod/baseRoad/extended_straght_road.tscn" id="1_q3uq6"]
+[ext_resource type="PackedScene" uid="uid://ds4w5fdioeq36" path="res://scenes/roads/baseRod/baseRoad/exetended_bend.tscn" id="2_dvyvi"]
+
+[node name="CityRoad" type="Node3D"]
+
+[node name="ExtendedStraghtRoad" parent="." instance=ExtResource("1_q3uq6")]
+
+[node name="ExtendedStraghtRoad9" parent="." instance=ExtResource("1_q3uq6")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 28.09, 0, 30.098)
+
+[node name="ExtendedStraghtRoad10" parent="." instance=ExtResource("1_q3uq6")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 28.09, 0, 45.05246)
+
+[node name="ExtendedStraghtRoad11" parent="." instance=ExtResource("1_q3uq6")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 28.09, 0, 60.269043)
+
+[node name="ExtendedStraghtRoad12" parent="." instance=ExtResource("1_q3uq6")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 28.09, 0, 72.76186)
+
+[node name="ExtendedStraghtRoad13" parent="." instance=ExtResource("1_q3uq6")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 28.09, 0, 87.32533)
+
+[node name="ExtendedStraghtRoad14" parent="." instance=ExtResource("1_q3uq6")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 28.09, 0, 96.89967)
+
+[node name="ExtendedStraghtRoad15" parent="." instance=ExtResource("1_q3uq6")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 28.09, 0, 96.89967)
+
+[node name="ExtendedStraghtRoad2" parent="." instance=ExtResource("1_q3uq6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18.80731, 0, 0)
+
+[node name="ExtendedStraghtRoad3" parent="." instance=ExtResource("1_q3uq6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -39.73529, 0, 0)
+
+[node name="ExtendedStraghtRoad4" parent="." instance=ExtResource("1_q3uq6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -64.79568, 0, 0)
+
+[node name="ExtendedStraghtRoad5" parent="." instance=ExtResource("1_q3uq6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -53.77145, 0, 0)
+
+[node name="ExtendedStraghtRoad6" parent="." instance=ExtResource("1_q3uq6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -29.821115, 0, 0)
+
+[node name="ExtendedStraghtRoad7" parent="." instance=ExtResource("1_q3uq6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -80.61214, 0, 0)
+
+[node name="ExtendedStraghtRoad8" parent="." instance=ExtResource("1_q3uq6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -95.71778, 0, 0)
+
+[node name="ExetendedBend" parent="." instance=ExtResource("2_dvyvi")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 29, 0, -6.930813)

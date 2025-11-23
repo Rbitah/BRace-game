@@ -1,0 +1,69 @@
+[gd_scene load_steps=6 format=3 uid="uid://kk10nus73ma"]
+
+[ext_resource type="Texture2D" uid="uid://c73acwvk8qhpn" path="res://assets/controls/joystickComplete/joystick_circle_pad_d.svg" id="1_joystick_pad"]
+[ext_resource type="Script" uid="uid://tiqbcmjivkcg" path="res://scripts/game/GameControls.gd" id="1_script"]
+[ext_resource type="Texture2D" uid="uid://glq1x3pkmh6y" path="res://assets/controls/joystickComplete/button_circle.svg" id="2_joystick_button"]
+[ext_resource type="Texture2D" uid="uid://du36w8s3hdgdh" path="res://assets/controls/joystickComplete/button_bean.svg" id="3_brake_button"]
+[ext_resource type="Texture2D" uid="uid://dnsqe34pdpnpl" path="res://assets/controls/joystickComplete/button_circle_wide.svg" id="4_accelerate_button"]
+
+[node name="GameControls" type="CanvasLayer"]
+script = ExtResource("1_script")
+
+[node name="UI" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -1.0
+offset_top = -16.0
+offset_right = 36.0
+offset_bottom = -12.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="Joystick" type="Control" parent="UI"]
+layout_mode = 1
+anchors_preset = 0
+offset_left = 72.0
+offset_top = 700.0
+offset_right = 200.0
+offset_bottom = 828.0
+
+[node name="JoystickPad" type="TextureRect" parent="UI/Joystick"]
+layout_mode = 1
+anchors_preset = -1
+offset_right = 128.0
+offset_bottom = 128.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(2, 2)
+texture = ExtResource("1_joystick_pad")
+stretch_mode = 5
+
+[node name="JoystickButton" type="TextureRect" parent="UI/Joystick"]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.96900004
+anchor_top = 0.95300007
+anchor_right = 0.96900004
+anchor_bottom = 0.95300007
+offset_left = -64.032005
+offset_top = -63.98401
+offset_right = -0.03200531
+offset_bottom = 0.015991211
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(2, 2)
+texture = ExtResource("2_joystick_button")
+stretch_mode = 5
+
+[node name="AccelerateButton" type="TouchScreenButton" parent="UI"]
+position = Vector2(1627, 792)
+scale = Vector2(2, 2)
+texture_normal = ExtResource("4_accelerate_button")
+
+[node name="BrakeButton" type="TouchScreenButton" parent="UI"]
+position = Vector2(1682, 947)
+scale = Vector2(2, 2)
+texture_normal = ExtResource("3_brake_button")

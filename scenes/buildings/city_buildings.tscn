@@ -1,0 +1,595 @@
+[gd_scene load_steps=53 format=3 uid="uid://cb4f3osm4f86n"]
+
+[ext_resource type="Script" uid="uid://bs7280ns4vnj7" path="res://scripts/game/city_buildings.gd" id="1_5tbgs"]
+[ext_resource type="PackedScene" uid="uid://4ghy0lk7n5x0" path="res://assets/env/kenney_city-kit-commercial_2.1/building-a.glb" id="1_27cra"]
+[ext_resource type="PackedScene" uid="uid://kk10nus73ma" path="res://scenes/game/game_controls.tscn" id="1_gamecontrols"]
+[ext_resource type="PackedScene" uid="uid://b1xq611x3d0ip" path="res://scenes/roads/baseRod/baseRoad/city_joined_roads.tscn" id="2_0ccm8"]
+[ext_resource type="PackedScene" uid="uid://ceq4tei81kmgy" path="res://assets/env/kenney_city-kit-commercial_2.1/building-b.glb" id="3_iuyc7"]
+[ext_resource type="PackedScene" uid="uid://sos5jup8gmi6" path="res://assets/env/kenney_city-kit-commercial_2.1/building-c.glb" id="4_owemk"]
+[ext_resource type="PackedScene" uid="uid://d2803cfl4ygf4" path="res://assets/env/kenney_city-kit-commercial_2.1/building-d.glb" id="5_gydnb"]
+[ext_resource type="PackedScene" uid="uid://bbn4fxgfjof5n" path="res://assets/env/kenney_city-kit-commercial_2.1/building-e.glb" id="6_sul4g"]
+[ext_resource type="PackedScene" uid="uid://bbuww7t8tdxl6" path="res://scenes/buildings/garden.tscn" id="7_wu5c6"]
+[ext_resource type="PackedScene" uid="uid://c3p8annygeitg" path="res://assets/env/kenney_city-kit-commercial_2.1/building-g.glb" id="8_nj7cc"]
+[ext_resource type="PackedScene" uid="uid://cxyn41vgnvamn" path="res://assets/env/kenney_city-kit-commercial_2.1/building-h.glb" id="9_5keys"]
+[ext_resource type="PackedScene" uid="uid://c06h3y3s5s0qp" path="res://assets/env/kenney_city-kit-commercial_2.1/building-i.glb" id="10_cdffa"]
+[ext_resource type="PackedScene" uid="uid://wxd0grdl60ko" path="res://assets/env/kenney_city-kit-commercial_2.1/building-j.glb" id="11_8esxq"]
+[ext_resource type="PackedScene" uid="uid://50v4xdw1q3a2" path="res://assets/env/kenney_city-kit-commercial_2.1/building-k.glb" id="12_4mrvy"]
+[ext_resource type="PackedScene" uid="uid://c7qs7ukls7qyx" path="res://assets/env/kenney_city-kit-commercial_2.1/building-l.glb" id="13_noyfh"]
+[ext_resource type="PackedScene" uid="uid://p6rdjlkoc0ip" path="res://assets/env/kenney_city-kit-industrial_1.0/building-a.glb" id="14_yaxfp"]
+[ext_resource type="PackedScene" uid="uid://ck4hkiwfpf272" path="res://assets/env/kenney_city-kit-industrial_1.0/building-b.glb" id="15_dm880"]
+[ext_resource type="PackedScene" uid="uid://dion2uxh0eewo" path="res://assets/env/kenney_city-kit-industrial_1.0/building-c.glb" id="16_4cleb"]
+[ext_resource type="PackedScene" uid="uid://fmnj6v6fuw2k" path="res://assets/env/kenney_city-kit-suburban_20/building-type-a.glb" id="17_o5ku4"]
+[ext_resource type="PackedScene" uid="uid://m0f3vchvglbx" path="res://assets/env/kenney_city-kit-suburban_20/building-type-b.glb" id="18_5tbgs"]
+[ext_resource type="PackedScene" uid="uid://da6rbcw6wm2in" path="res://assets/env/kenney_city-kit-suburban_20/building-type-c.glb" id="19_7l43b"]
+[ext_resource type="PackedScene" uid="uid://ya2f2v4mv35d" path="res://assets/env/kenney_city-kit-industrial_1.0/chimney-small.glb" id="20_noyfh"]
+[ext_resource type="PackedScene" uid="uid://snx5tnyhf5v8" path="res://assets/env/kenney_city-kit-suburban_20/fence-3x3.glb" id="20_ycmnb"]
+[ext_resource type="PackedScene" uid="uid://c11pc38kpah3n" path="res://assets/env/kenney_city-kit-suburban_20/fence.glb" id="21_76inv"]
+[ext_resource type="PackedScene" uid="uid://b74yvifv747is" path="res://scenes/vehicles/suv.tscn" id="22_fnc3q"]
+[ext_resource type="PackedScene" uid="uid://bptxbj4tjgkky" path="res://scenes/buildings/city_plants.tscn" id="23_iuyc7"]
+[ext_resource type="PackedScene" uid="uid://cj42sd8e3tk8q" path="res://assets/env/kenney_city-kit-suburban_20/tree-small.glb" id="24_owemk"]
+[ext_resource type="PackedScene" uid="uid://x0k7tnhmn1qd" path="res://assets/env/kenney_city-kit-industrial_1.0/building-h.glb" id="26_yaxfp"]
+[ext_resource type="PackedScene" uid="uid://cx3jyxhejq2th" path="res://assets/env/kenney_city-kit-industrial_1.0/building-m.glb" id="27_dm880"]
+[ext_resource type="PackedScene" uid="uid://uxv1ix43epor" path="res://assets/env/kenney_city-kit-industrial_1.0/building-o.glb" id="28_4cleb"]
+[ext_resource type="PackedScene" uid="uid://codr2y8tvoxq1" path="res://assets/env/kenney_city-kit-industrial_1.0/building-s.glb" id="29_o5ku4"]
+[ext_resource type="PackedScene" uid="uid://bbafp4dlf68l7" path="res://assets/env/kenney_city-kit-industrial_1.0/chimney-basic.glb" id="30_5tbgs"]
+[ext_resource type="PackedScene" uid="uid://rjfdivdjguk3" path="res://assets/env/kenney_city-kit-industrial_1.0/chimney-large.glb" id="31_7l43b"]
+[ext_resource type="PackedScene" uid="uid://c7tv6vme3xju3" path="res://assets/env/kenney_city-kit-industrial_1.0/detail-tank.glb" id="32_ycmnb"]
+[ext_resource type="PackedScene" uid="uid://cw2n54rd8itvd" path="res://assets/env/kenney_prototype-kit/wall-doorway.glb" id="33_76inv"]
+[ext_resource type="PackedScene" uid="uid://sihjntuat1vs" path="res://assets/env/kenney_city-kit-commercial_2.1/building-n.glb" id="34_fnc3q"]
+[ext_resource type="Script" uid="uid://c7kmu4rmb4jtc" path="res://scripts/game/LapTrigger.gd" id="35_dm880"]
+[ext_resource type="Script" uid="uid://hj1px5ylecfk" path="res://scripts/game/RaceUI.gd" id="36_4cleb"]
+[ext_resource type="Texture2D" uid="uid://dvrahjpl1xn5o" path="res://checkered_pattern.svg" id="37_4cleb"]
+[ext_resource type="Script" uid="uid://rmxv4c5a6h6f" path="res://scripts/game/countdown_label.gd" id="37_o5ku4"]
+[ext_resource type="PackedScene" uid="uid://cmtvba8gs8i02" path="res://scenes/aicars/ai_car_race_three.tscn" id="41_fnc3q"]
+[ext_resource type="PackedScene" uid="uid://dv80lipshh43b" path="res://scenes/aicars/aicar_new.tscn" id="42_76inv"]
+[ext_resource type="PackedScene" uid="uid://ckcgs2ip1xosm" path="res://scenes/aicars/ai_car_race_two.tscn" id="42_fnc3q"]
+[ext_resource type="AudioStream" uid="uid://bper7sh00sw8j" path="res://assets/sound/09_LOOP_Daily_Chores_by_Florian_Stracker.wav" id="43_music"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_o5ku4"]
+size = Vector3(116.13455, 5, 2)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_o5ku4"]
+albedo_texture = ExtResource("37_4cleb")
+uv1_scale = Vector3(2, 4, 2)
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_5tbgs"]
+material = SubResource("StandardMaterial3D_o5ku4")
+size = Vector2(3, 13)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_gameover"]
+bg_color = Color(0.08, 0.1, 0.18, 0.95)
+border_width_left = 4
+border_width_top = 4
+border_width_right = 4
+border_width_bottom = 4
+border_color = Color(0.2, 0.4, 0.8, 1)
+corner_radius_top_left = 15
+corner_radius_top_right = 15
+corner_radius_bottom_right = 15
+corner_radius_bottom_left = 15
+shadow_size = 10
+shadow_offset = Vector2(0, 5)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_button_normal"]
+bg_color = Color(0.15, 0.2, 0.35, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.2, 0.4, 0.8, 0.7)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_button_pressed"]
+bg_color = Color(0.2, 0.4, 0.8, 0.4)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.2, 0.4, 0.8, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_button_hover"]
+bg_color = Color(0.2, 0.3, 0.45, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.2, 0.4, 0.8, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[sub_resource type="Curve3D" id="Curve3D_ycmnb"]
+closed = true
+_data = {
+"points": PackedVector3Array(0, 0, 0, 0, 0, 0, -22.620117, 0, 8.320055, 0, 0, 0, 0, 0, 0, -88.33148, 0, 8.470946, 0, 0, 0, 0, 0, 0, -124.73929, 0, 6.8905287, 0, 0, 0, 0, 0, 0, -129.29642, 0, 9.0847025, 0, 0, 0, 0, 0, 0, -132.3345, 0, 13.473042, 0, 0, 0, 0, 0, 0, -130.42648, 0, 51.28554, 0, 0, 0, 0, 0, 0, -131.10593, 0, 131.82147, 0, 0, 0, 0, 0, 0, -131.39862, 0, 170.8425, 0, 0, 0, 0, 0, 0, -132.16554, 0, 175.95476, -1.6044464, 0, -4.6007996, 1.6044464, 0, 4.6007996, -130.60352, 0, 181.57803, 0, 0, 0, 0, 0, 0, -127.649765, 0, 183.33867, 0, 0, 0, 0, 0, 0, -79.96612, 0, 181.68091, 0, 0, 0, 0, 0, 0, -45.295204, 0, 181.48203, 0, 0, 0, 0, 0, 0, -7.8066826, 0, 181.48262, 0, 0, 0, 0, 0, 0, 25.115974, 0, 184.27588, -2.9771996, 0, 3.225296, 2.9771996, 0, -3.225296, 27.74149, 0, 180.9513, 0, 0, 0, 0, 0, 0, 29.80204, 0, 173.34172, 0, 0, 0, 0, 0, 0, 28.0937, 0, 125.420746, 0, 0, 0, 0, 0, 0, 28.099699, 0, 95.22125, 0, 0, 0, 0, 0, 0, 28.087412, 0, 71.40376, 0, 0, 0, 0, 0, 0, 28.09348, 0, 48.737408, 0, 0, 0, 0, 0, 0, 28.011997, 0, 21.531708, 0, 0, 0, 0, 0, 0, 27.893852, 0, 13.646568, 2.4599648, 0, 1.7364454, -2.4599648, 0, -1.7364454, 24.654408, 0, 10.0251465, 0, 0, 0, 0, 0, 0, 19.97394, 0, 9.060097, 0, 0, 0, 0, 0, 0, 8.333003, 0, 9.113876),
+"tilts": PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+}
+point_count = 26
+
+[node name="CityBuildings" type="Node3D"]
+script = ExtResource("1_5tbgs")
+
+[node name="BackgroundMusic" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("43_music")
+
+[node name="SUV" parent="." instance=ExtResource("22_fnc3q")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 1.9739189, 0, 8.146843)
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="."]
+transform = Transform3D(0.866025, -0.433013, 0.25, 0, 0.5, 0.866025, -0.5, -0.75, 0.433013, 0, 150, 0)
+light_color = Color(1, 0.95, 0.9, 1)
+light_energy = 1.5
+light_indirect_energy = 1.2
+light_angular_distance = 2.0
+light_specular = 0.8
+shadow_enabled = true
+shadow_bias = 0.02
+shadow_blur = 1.5
+directional_shadow_mode = 1
+directional_shadow_blend_splits = true
+directional_shadow_max_distance = 200.0
+
+[node name="FillLight" type="DirectionalLight3D" parent="."]
+transform = Transform3D(-0.707107, -0.5, -0.5, 0, 0.707107, -0.707107, 0.707107, -0.5, -0.5, 0, 50, 0)
+light_color = Color(0.7, 0.8, 1, 1)
+light_energy = 0.4
+light_indirect_energy = 0.3
+light_specular = 0.2
+
+[node name="BackLight" type="DirectionalLight3D" parent="."]
+transform = Transform3D(-0.866025, 0.433013, -0.25, 0, 0.5, 0.866025, 0.5, 0.75, -0.433013, 0, 100, 0)
+light_color = Color(0.8, 0.85, 1, 1)
+light_energy = 0.3
+light_indirect_energy = 0.2
+light_specular = 0.1
+
+[node name="Node3D" type="Node3D" parent="."]
+
+[node name="Node3D" type="Node3D" parent="Node3D"]
+
+[node name="building-a2" parent="Node3D/Node3D" instance=ExtResource("1_27cra")]
+transform = Transform3D(-25, 0, -3.774895e-06, 0, 25, 0, 3.774895e-06, 0, -25, -105.86784, 0, -12.301636)
+
+[node name="building-b2" parent="Node3D/Node3D" instance=ExtResource("3_iuyc7")]
+transform = Transform3D(25, 0, 0, 0, 25, 0, 0, 0, 25, -109.1746, 0, 42.30844)
+
+[node name="building-c2" parent="Node3D/Node3D" instance=ExtResource("4_owemk")]
+transform = Transform3D(-1.0927846e-06, 0, 24.999998, 0, 25, 0, -24.999998, 0, -1.0927846e-06, -107.360054, 0, 77.07901)
+
+[node name="building-d2" parent="Node3D/Node3D" instance=ExtResource("5_gydnb")]
+transform = Transform3D(25, 0, 0, 0, 25, 0, 0, 0, 25, -82.17665, 0, 30.365623)
+
+[node name="building-e2" parent="Node3D/Node3D" instance=ExtResource("6_sul4g")]
+transform = Transform3D(25, 0, 0, 0, 25, 0, 0, 0, 25, -74.76833, 0, -16.26714)
+
+[node name="Garden" parent="Node3D/Node3D" instance=ExtResource("7_wu5c6")]
+transform = Transform3D(-1.0927847e-06, 0, -25, 0, 25, 0, 25, 0, -1.0927847e-06, 47.137737, 0, 29.591507)
+
+[node name="Garden3" parent="Node3D/Node3D" instance=ExtResource("7_wu5c6")]
+transform = Transform3D(-1.0927847e-06, 0, -25, 0, 25, 0, 25, 0, -1.0927847e-06, -63.018116, 0, 20.353233)
+
+[node name="Garden2" parent="Node3D/Node3D" instance=ExtResource("7_wu5c6")]
+transform = Transform3D(-1.0927847e-06, 0, -25, 0, 25, 0, 25, 0, -1.0927847e-06, 47.137737, 0, 99.030594)
+
+[node name="Node3D2" type="Node3D" parent="Node3D"]
+
+[node name="building-g2" parent="Node3D/Node3D2" instance=ExtResource("8_nj7cc")]
+transform = Transform3D(25, 0, 0, 0, 25, 0, 0, 0, 25, -99.12302, 0, 134.07698)
+
+[node name="building-h2" parent="Node3D/Node3D2" instance=ExtResource("9_5keys")]
+transform = Transform3D(-1.0927847e-06, 0, -25, 0, 25, 0, 25, 0, -1.0927847e-06, 9.2170925, 0, 91.55166)
+
+[node name="building-i2" parent="Node3D/Node3D2" instance=ExtResource("10_cdffa")]
+transform = Transform3D(25, 0, 0, 0, 25, 0, 0, 0, 25, -94.30884, 0, 146.91483)
+
+[node name="building-j2" parent="Node3D/Node3D2" instance=ExtResource("11_8esxq")]
+transform = Transform3D(25, 0, 0, 0, 25, 0, 0, 0, 25, -4.806946, 0, 31.335213)
+
+[node name="building-k2" parent="Node3D/Node3D2" instance=ExtResource("12_4mrvy")]
+transform = Transform3D(25, 0, 0, 0, 25, 0, 0, 0, 25, -97.353355, 0, 161.79158)
+
+[node name="building-l2" parent="Node3D/Node3D2" instance=ExtResource("13_noyfh")]
+transform = Transform3D(-1.0927847e-06, 0, -25, 0, 25, 0, 25, 0, -1.0927847e-06, 1.0136185, 0, 154.13611)
+
+[node name="building-a2" parent="Node3D/Node3D2" instance=ExtResource("14_yaxfp")]
+transform = Transform3D(-1.0927847e-06, 0, -25, 0, 25, 0, 25, 0, -1.0927847e-06, -155.50009, 0, 101.9824)
+
+[node name="building-a3" parent="Node3D/Node3D2" instance=ExtResource("14_yaxfp")]
+transform = Transform3D(-1.0927847e-06, 0, -25, 0, 25, 0, 25, 0, -1.0927847e-06, -155.50009, 0, 54.252968)
+
+[node name="building-b2" parent="Node3D/Node3D2" instance=ExtResource("15_dm880")]
+transform = Transform3D(0.7058923, 0, -24.990032, 0, 25, 0, 24.990032, 0, 0.7058923, -151.45587, 0, 191.70311)
+
+[node name="building-c2" parent="Node3D/Node3D2" instance=ExtResource("16_4cleb")]
+transform = Transform3D(25.000002, 0, 0, 0, 25, 0, 0, 0, 25.000002, -22.096008, 0, 215.89949)
+
+[node name="building-type-a2" parent="Node3D/Node3D2" instance=ExtResource("17_o5ku4")]
+transform = Transform3D(-1.0927847e-06, 0, 25, 0, 25, 0, -25, 0, -1.0927847e-06, 49.67057, 0, 8.908078)
+
+[node name="building-type-b2" parent="Node3D/Node3D2" instance=ExtResource("18_5tbgs")]
+transform = Transform3D(25, 0, 0, 0, 25, 0, 0, 0, 25, 106.75964, 0, 12.117536)
+
+[node name="building-type-c2" parent="Node3D/Node3D2" instance=ExtResource("19_7l43b")]
+transform = Transform3D(-1.0927847e-06, 0, 25, 0, 25, 0, -25, 0, -1.0927847e-06, 79.62509, 0, 82.72565)
+
+[node name="chimney-small2" parent="Node3D/Node3D2" instance=ExtResource("20_noyfh")]
+transform = Transform3D(25, 0, 0, 0, 25, 0, 0, 0, 25, 91.33791, 0, 103.33688)
+
+[node name="Fence" type="Node3D" parent="Node3D"]
+
+[node name="fence-3x32" parent="Node3D/Fence" instance=ExtResource("20_ycmnb")]
+transform = Transform3D(-1.0927847e-06, 0, -25, 0, 25, 0, 25, 0, -1.0927847e-06, 99.279305, 0, -5.5457897)
+
+[node name="fence2" parent="Node3D/Fence" instance=ExtResource("21_76inv")]
+transform = Transform3D(25, 0, 0, 0, 25, 0, 0, 0, 25, 88.41831, 0, 32.57622)
+
+[node name="fence15" parent="Node3D/Fence" instance=ExtResource("21_76inv")]
+transform = Transform3D(25, 0, 0, 0, 25, 0, 0, 0, 25, 85.05103, 0, 32.57622)
+
+[node name="fence7" parent="Node3D/Fence" instance=ExtResource("21_76inv")]
+transform = Transform3D(-1.0927848e-06, 0, 25.000002, 0, 25, 0, -25.000002, 0, -1.0927848e-06, 79.90653, 0, 27.448048)
+
+[node name="fence16" parent="Node3D/Fence" instance=ExtResource("21_76inv")]
+transform = Transform3D(-1.0927848e-06, 0, 25.000002, 0, 25, 0, -25.000002, 0, -1.0927848e-06, 79.90653, 0, 16.972088)
+
+[node name="fence18" parent="Node3D/Fence" instance=ExtResource("21_76inv")]
+transform = Transform3D(-1.0927848e-06, 0, 25.000002, 0, 25, 0, -25.000002, 0, -1.0927848e-06, 79.90653, 0, 14.166029)
+
+[node name="fence17" parent="Node3D/Fence" instance=ExtResource("21_76inv")]
+transform = Transform3D(24.998337, 0, -0.28840855, 0, 25, 0, 0.28840855, 0, 24.998337, 85.05098, 0, 9.395727)
+
+[node name="fence3" parent="Node3D/Fence" instance=ExtResource("21_76inv")]
+transform = Transform3D(25, 0, 0, 0, 25, 0, 0, 0, 25, 106.23186, 0, 32.57622)
+
+[node name="fence4" parent="Node3D/Fence" instance=ExtResource("21_76inv")]
+transform = Transform3D(25, 0, 0, 0, 25, 0, 0, 0, 25, 113.11359, 0, 32.57622)
+
+[node name="fence5" parent="Node3D/Fence" instance=ExtResource("21_76inv")]
+transform = Transform3D(25, 0, 0, 0, 25, 0, 0, 0, 25, 119.69446, 0, 32.57622)
+
+[node name="fence6" parent="Node3D/Fence" instance=ExtResource("21_76inv")]
+transform = Transform3D(25, 0, 0, 0, 25, 0, 0, 0, 25, 130.28392, 0, 32.57622)
+
+[node name="fence8" parent="Node3D/Fence" instance=ExtResource("21_76inv")]
+transform = Transform3D(0.14442612, 0, 24.999582, 0, 25, 0, -24.999582, 0, 0.14442612, 135.35376, 0, 27.438498)
+
+[node name="fence9" parent="Node3D/Fence" instance=ExtResource("21_76inv")]
+transform = Transform3D(0.14442612, 0, 24.999582, 0, 25, 0, -24.999582, 0, 0.14442612, 135.41495, 0, 16.84921)
+
+[node name="fence10" parent="Node3D/Fence" instance=ExtResource("21_76inv")]
+transform = Transform3D(0.14442612, 0, 24.999582, 0, 25, 0, -24.999582, 0, 0.14442612, 135.48314, 0, 5.044325)
+
+[node name="fence11" parent="Node3D/Fence" instance=ExtResource("21_76inv")]
+transform = Transform3D(0.14442612, 0, 24.999582, 0, 25, 0, -24.999582, 0, 0.14442612, 135.35376, 0, -5.0656147)
+
+[node name="fence12" parent="Node3D/Fence" instance=ExtResource("21_76inv")]
+transform = Transform3D(0.14442612, 0, 24.999582, 0, 25, 0, -24.999582, 0, 0.14442612, 135.41495, 0, -15.6549015)
+
+[node name="fence13" parent="Node3D/Fence" instance=ExtResource("21_76inv")]
+transform = Transform3D(-24.999998, 0, -2.1855692e-06, 0, 25.000004, 0, 2.1855692e-06, 0, -24.999998, 130.18103, 0, -20.531889)
+
+[node name="fence14" parent="Node3D/Fence" instance=ExtResource("21_76inv")]
+transform = Transform3D(-24.999998, 0, -2.1855692e-06, 0, 25.000004, 0, 2.1855692e-06, 0, -24.999998, 115.599106, 0, -20.531889)
+
+[node name="CityPlants" parent="Node3D/Fence" instance=ExtResource("23_iuyc7")]
+transform = Transform3D(-1.0927846e-06, 0, -24.999998, 0, 25, 0, 24.999998, 0, -1.0927846e-06, 88.82913, 0, -15.588615)
+
+[node name="CityPlants2" parent="Node3D/Fence" instance=ExtResource("23_iuyc7")]
+transform = Transform3D(-1.0927846e-06, 0, -24.999998, 0, 25, 0, 24.999998, 0, -1.0927846e-06, 95.920586, 0, -15.588615)
+
+[node name="CityPlants3" parent="Node3D/Fence" instance=ExtResource("23_iuyc7")]
+transform = Transform3D(-1.0927846e-06, 0, -24.999998, 0, 25, 0, 24.999998, 0, -1.0927846e-06, 103.12115, 0, -15.588615)
+
+[node name="CityPlants4" parent="Node3D/Fence" instance=ExtResource("23_iuyc7")]
+transform = Transform3D(-1.0927846e-06, 0, -24.999998, 0, 25, 0, 24.999998, 0, -1.0927846e-06, 110.4308, 0, -15.588615)
+
+[node name="CityPlants5" parent="Node3D/Fence" instance=ExtResource("23_iuyc7")]
+transform = Transform3D(-1.0927846e-06, 0, -24.999998, 0, 25, 0, 24.999998, 0, -1.0927846e-06, 117.74046, 0, -15.588615)
+
+[node name="CityPlants10" parent="Node3D/Fence" instance=ExtResource("23_iuyc7")]
+transform = Transform3D(24.997236, 0, -0.3717435, 0, 25.000004, 0, 0.3717435, 0, 24.997236, 130.43307, 0, 23.566195)
+
+[node name="CityPlants12" parent="Node3D/Fence" instance=ExtResource("23_iuyc7")]
+transform = Transform3D(24.997236, 0, -0.3717435, 0, 25.000004, 0, 0.3717435, 0, 24.997236, 130.54015, 0, 16.366428)
+
+[node name="CityPlants13" parent="Node3D/Fence" instance=ExtResource("23_iuyc7")]
+transform = Transform3D(24.997236, 0, -0.3717435, 0, 25.000004, 0, 0.3717435, 0, 24.997236, 130.64883, 0, 9.057583)
+
+[node name="CityPlants14" parent="Node3D/Fence" instance=ExtResource("23_iuyc7")]
+transform = Transform3D(24.997236, 0, -0.3717435, 0, 25.000004, 0, 0.3717435, 0, 24.997236, 130.75754, 0, 1.7487278)
+
+[node name="CityPlants6" parent="Node3D/Fence" instance=ExtResource("23_iuyc7")]
+transform = Transform3D(-1.0927846e-06, 0, -24.999998, 0, 25, 0, 24.999998, 0, -1.0927846e-06, 131.35658, 0, -15.588615)
+
+[node name="CityPlants11" parent="Node3D/Fence" instance=ExtResource("23_iuyc7")]
+transform = Transform3D(-1.0927846e-06, 0, -24.999998, 0, 25, 0, 24.999998, 0, -1.0927846e-06, 131.35658, 0, -6.171853)
+
+[node name="CityPlants7" parent="Node3D/Fence" instance=ExtResource("23_iuyc7")]
+transform = Transform3D(-1.0927846e-06, 0, -24.999998, 0, 25, 0, 24.999998, 0, -1.0927846e-06, 93.6295, 0, 2.503378)
+
+[node name="CityPlants8" parent="Node3D/Fence" instance=ExtResource("23_iuyc7")]
+transform = Transform3D(-1.0927846e-06, 0, -24.999998, 0, 25, 0, 24.999998, 0, -1.0927846e-06, 100.83006, 0, 2.503378)
+
+[node name="tree-small2" parent="Node3D/Fence" instance=ExtResource("24_owemk")]
+transform = Transform3D(25, 0, 0, 0, 25, 0, 0, 0, 25, 131.5816, 0, 29.768238)
+
+[node name="Node3D3" type="Node3D" parent="Node3D"]
+
+[node name="building-a2" parent="Node3D/Node3D3" instance=ExtResource("1_27cra")]
+transform = Transform3D(25, 0, 0, 0, 25, 0, 0, 0, 25, -44.478523, 0, 142.89531)
+
+[node name="building-a3" parent="Node3D/Node3D3" instance=ExtResource("14_yaxfp")]
+transform = Transform3D(25, 0, 0, 0, 25, 0, 0, 0, 25, -119.66309, 0, 210.44032)
+
+[node name="building-b2" parent="Node3D/Node3D3" instance=ExtResource("15_dm880")]
+transform = Transform3D(-25, 0, -2.1855694e-06, 0, 25, 0, 2.1855694e-06, 0, -25, -42.44654, 0, -20.03183)
+
+[node name="building-h2" parent="Node3D/Node3D3" instance=ExtResource("26_yaxfp")]
+transform = Transform3D(25, 0, 0, 0, 25, 0, 0, 0, 25, -17.284615, 0, 73.80679)
+
+[node name="building-m2" parent="Node3D/Node3D3" instance=ExtResource("27_dm880")]
+transform = Transform3D(-0.61036944, 0, 24.99255, 0, 25.000004, 0, -24.99255, 0, -0.61036944, -62.35801, 0, -60.112823)
+
+[node name="building-o2" parent="Node3D/Node3D3" instance=ExtResource("28_4cleb")]
+transform = Transform3D(25, 0, 0, 0, 25, 0, 0, 0, 25, 20.54589, 0, 199.79173)
+
+[node name="building-s2" parent="Node3D/Node3D3" instance=ExtResource("29_o5ku4")]
+transform = Transform3D(25, 0, 0, 0, 25, 0, 0, 0, 25, -15.774933, 0, 33.168404)
+
+[node name="chimney-basic2" parent="Node3D/Node3D3" instance=ExtResource("30_5tbgs")]
+transform = Transform3D(25, 0, 0, 0, 25, 0, 0, 0, 25, -54.63862, 0, 195.7277)
+
+[node name="chimney-large2" parent="Node3D/Node3D3" instance=ExtResource("31_7l43b")]
+transform = Transform3D(25, 0, 0, 0, 25, 0, 0, 0, 25, -21.311836, 0, 259.755)
+
+[node name="detail-tank2" parent="Node3D/Node3D3" instance=ExtResource("32_ycmnb")]
+transform = Transform3D(-24.993752, 0, -0.55889493, 0, 25, 0, 0.55889493, 0, -24.993752, 78.59308, 0, 105.72465)
+
+[node name="wall-doorway2" parent="Node3D/Node3D3" instance=ExtResource("33_76inv")]
+transform = Transform3D(-20, 0, -3.019916e-06, 0, 20, 0, 3.019916e-06, 0, -20, 16.356018, 0, 66.86414)
+
+[node name="building-g2" parent="Node3D/Node3D3" instance=ExtResource("8_nj7cc")]
+transform = Transform3D(25, 0, 0, 0, 25, 0, 0, 0, 25, -156.0534, 0, 7.5600667)
+
+[node name="building-n2" parent="Node3D/Node3D3" instance=ExtResource("34_fnc3q")]
+transform = Transform3D(-23.000002, 0, 2.010724e-06, 0, 23.000002, 0, -2.010724e-06, 0, -23.000002, -5.5364, 0.8844757, 128.51736)
+
+[node name="LapTrigger" type="Area3D" parent="."]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, -0.78)
+script = ExtResource("35_dm880")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="LapTrigger"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11.997513, 0, 0)
+shape = SubResource("BoxShape3D_o5ku4")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="LapTrigger"]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -8.839957, 0.149, -0.2560004)
+mesh = SubResource("PlaneMesh_5tbgs")
+skeleton = NodePath("../..")
+
+[node name="RaceUI" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("36_4cleb")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="RaceUI"]
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_bottom = 200.0
+grow_horizontal = 2
+alignment = 1
+
+[node name="VBoxContainer" type="VBoxContainer" parent="RaceUI/HBoxContainer"]
+layout_mode = 2
+
+[node name="SpeedPanel" type="PanelContainer" parent="RaceUI/HBoxContainer/VBoxContainer"]
+custom_minimum_size = Vector2(250, 100)
+layout_mode = 2
+
+[node name="SpeedLabel" type="Label" parent="RaceUI/HBoxContainer/VBoxContainer/SpeedPanel"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 0, 1)
+theme_override_font_sizes/font_size = 48
+text = "0 KM/H"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="VBoxContainer4" type="VBoxContainer" parent="RaceUI/HBoxContainer"]
+layout_mode = 2
+
+[node name="GameTime" type="PanelContainer" parent="RaceUI/HBoxContainer/VBoxContainer4"]
+custom_minimum_size = Vector2(250, 100)
+layout_mode = 2
+
+[node name="ElapsedTime" type="Label" parent="RaceUI/HBoxContainer/VBoxContainer4/GameTime"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 0, 1)
+theme_override_font_sizes/font_size = 48
+text = "00:00"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="VBoxContainer2" type="VBoxContainer" parent="RaceUI/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 8
+
+[node name="LapPanel" type="PanelContainer" parent="RaceUI/HBoxContainer/VBoxContainer2"]
+custom_minimum_size = Vector2(300, 100)
+layout_mode = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="RaceUI/HBoxContainer/VBoxContainer2/LapPanel"]
+layout_mode = 2
+
+[node name="LapLabel" type="Label" parent="RaceUI/HBoxContainer/VBoxContainer2/LapPanel"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 1, 1, 1)
+theme_override_font_sizes/font_size = 32
+text = "Lap 1 / 3"
+horizontal_alignment = 1
+
+[node name="LapTimeLabel" type="Label" parent="RaceUI/HBoxContainer/VBoxContainer2/LapPanel"]
+visible = false
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 24
+text = "Time: 00:00:00"
+horizontal_alignment = 1
+
+[node name="VBoxContainer3" type="VBoxContainer" parent="RaceUI/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 8
+
+[node name="PositionPanel" type="PanelContainer" parent="RaceUI/HBoxContainer/VBoxContainer3"]
+custom_minimum_size = Vector2(250, 100)
+layout_mode = 2
+
+[node name="PositionLabel" type="Label" parent="RaceUI/HBoxContainer/VBoxContainer3/PositionPanel"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 1, 0.5, 1)
+theme_override_font_sizes/font_size = 48
+text = "1st / 5"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="GameOverPanel" type="PanelContainer" parent="RaceUI"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -300.0
+offset_top = -220.0
+offset_right = 300.0
+offset_bottom = 220.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_gameover")
+
+[node name="MarginContainer" type="MarginContainer" parent="RaceUI/GameOverPanel"]
+layout_mode = 2
+theme_override_constants/margin_left = 30
+theme_override_constants/margin_top = 30
+theme_override_constants/margin_right = 30
+theme_override_constants/margin_bottom = 30
+
+[node name="VBoxContainer" type="VBoxContainer" parent="RaceUI/GameOverPanel/MarginContainer"]
+layout_mode = 2
+theme_override_constants/separation = 25
+alignment = 1
+
+[node name="TitleLabel" type="Label" parent="RaceUI/GameOverPanel/MarginContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.7, 0.85, 1, 1)
+theme_override_colors/font_shadow_color = Color(0.2, 0.4, 0.8, 0.8)
+theme_override_constants/shadow_offset_x = 2
+theme_override_constants/shadow_offset_y = 2
+theme_override_font_sizes/font_size = 48
+text = "RACE FINISHED!"
+horizontal_alignment = 1
+
+[node name="Divider" type="HSeparator" parent="RaceUI/GameOverPanel/MarginContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_constants/separation = 10
+theme_override_styles/separator = SubResource("StyleBoxFlat_button_normal")
+
+[node name="StatsContainer" type="VBoxContainer" parent="RaceUI/GameOverPanel/MarginContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="TotalLapsLabel" type="Label" parent="RaceUI/GameOverPanel/MarginContainer/VBoxContainer/StatsContainer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.8, 0.8, 1, 1)
+theme_override_font_sizes/font_size = 20
+text = "Completed 3 Laps"
+horizontal_alignment = 1
+
+[node name="Spacer" type="Control" parent="RaceUI/GameOverPanel/MarginContainer/VBoxContainer"]
+custom_minimum_size = Vector2(0, 20)
+layout_mode = 2
+
+[node name="ButtonsContainer" type="VBoxContainer" parent="RaceUI/GameOverPanel/MarginContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_constants/separation = 15
+
+[node name="ReplayButton" type="Button" parent="RaceUI/GameOverPanel/MarginContainer/VBoxContainer/ButtonsContainer"]
+custom_minimum_size = Vector2(250, 60)
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_pressed_color = Color(1, 0.84, 0, 1)
+theme_override_colors/font_hover_color = Color(1, 0.84, 0, 1)
+theme_override_font_sizes/font_size = 26
+theme_override_styles/normal = SubResource("StyleBoxFlat_button_normal")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_button_pressed")
+theme_override_styles/hover = SubResource("StyleBoxFlat_button_hover")
+text = "REPLAY"
+
+[node name="BackButton" type="Button" parent="RaceUI/GameOverPanel/MarginContainer/VBoxContainer/ButtonsContainer"]
+custom_minimum_size = Vector2(250, 60)
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_pressed_color = Color(1, 0.84, 0, 1)
+theme_override_colors/font_hover_color = Color(1, 0.84, 0, 1)
+theme_override_font_sizes/font_size = 26
+theme_override_styles/normal = SubResource("StyleBoxFlat_button_normal")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_button_pressed")
+theme_override_styles/hover = SubResource("StyleBoxFlat_button_hover")
+text = "BACK TO MENU"
+
+[node name="CountdownLabel" type="Label" parent="RaceUI"]
+visible = false
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -200.0
+offset_top = -100.0
+offset_right = 200.0
+offset_bottom = 100.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(1, 0.8, 0.2, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.8)
+theme_override_constants/shadow_offset_x = 4
+theme_override_constants/shadow_offset_y = 4
+theme_override_font_sizes/font_size = 120
+text = "3"
+horizontal_alignment = 1
+vertical_alignment = 1
+script = ExtResource("37_o5ku4")
+
+[node name="CityJoinedRoads" parent="." instance=ExtResource("2_0ccm8")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.006916523, -0.02107644, 7.9409466)
+
+[node name="GameControls" parent="." instance=ExtResource("1_gamecontrols")]
+
+[node name="Path3D" type="Path3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.15636063, 0, -0.4084959)
+curve = SubResource("Curve3D_ycmnb")
+
+[node name="AiCarRaceThree" parent="." instance=ExtResource("41_fnc3q")]
+transform = Transform3D(-4.3711385e-08, 0, -0.99999994, 0, 1, 0, 0.99999994, 0, -4.3711385e-08, 0.44031334, 0, 12.044125)
+
+[node name="AiCarRaceTwo" parent="." instance=ExtResource("42_fnc3q")]
+transform = Transform3D(-4.3711385e-08, 0, -0.99999994, 0, 1, 0, 0.99999994, 0, -4.3711385e-08, 0.44031334, 0, 10.19595)
+
+[node name="AICARNew3" parent="." instance=ExtResource("42_76inv")]
+transform = Transform3D(-4.3711385e-08, 0, -0.99999994, 0, 1, 0, 0.99999994, 0, -4.3711385e-08, 1.8477287, 0, 6.1927223)
+
+[node name="AICARNew2" parent="." instance=ExtResource("42_76inv")]
+transform = Transform3D(-4.3711385e-08, 0, -0.99999994, 0, 1, 0, 0.99999994, 0, -4.3711385e-08, 2, 0, 4.125781)

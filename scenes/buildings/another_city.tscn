@@ -1,0 +1,207 @@
+[gd_scene load_steps=35 format=3 uid="uid://wseuddeyqnff"]
+
+[ext_resource type="PackedScene" uid="uid://csspy2247uocs" path="res://scenes/floor/baseFloor/ground_floor.tscn" id="1_ha7a8"]
+[ext_resource type="PackedScene" uid="uid://4ghy0lk7n5x0" path="res://assets/env/kenney_city-kit-commercial_2.1/building-a.glb" id="2_8axqr"]
+[ext_resource type="PackedScene" uid="uid://ceq4tei81kmgy" path="res://assets/env/kenney_city-kit-commercial_2.1/building-b.glb" id="3_apwik"]
+[ext_resource type="PackedScene" uid="uid://sos5jup8gmi6" path="res://assets/env/kenney_city-kit-commercial_2.1/building-c.glb" id="4_k5h5a"]
+[ext_resource type="PackedScene" uid="uid://bbn4fxgfjof5n" path="res://assets/env/kenney_city-kit-commercial_2.1/building-e.glb" id="5_ddaft"]
+[ext_resource type="PackedScene" uid="uid://bx7rorih4fpfk" path="res://assets/env/kenney_city-kit-industrial_1.0/building-f.glb" id="6_13qam"]
+[ext_resource type="PackedScene" uid="uid://xwxh8y78bsxa" path="res://assets/env/kenney_city-kit-industrial_1.0/building-g.glb" id="7_oa8tk"]
+[ext_resource type="PackedScene" uid="uid://dion2uxh0eewo" path="res://assets/env/kenney_city-kit-industrial_1.0/building-c.glb" id="8_0i2a5"]
+[ext_resource type="PackedScene" uid="uid://pscyh10rt2xu" path="res://assets/env/kenney_city-kit-industrial_1.0/building-e.glb" id="9_p2lc1"]
+[ext_resource type="PackedScene" uid="uid://20f4ip2abnxp" path="res://assets/env/kenney_city-kit-industrial_1.0/building-j.glb" id="10_bxpof"]
+[ext_resource type="PackedScene" uid="uid://dhn3qr8o58mr" path="res://assets/env/kenney_city-kit-industrial_1.0/building-q.glb" id="11_liqia"]
+[ext_resource type="PackedScene" uid="uid://codr2y8tvoxq1" path="res://assets/env/kenney_city-kit-industrial_1.0/building-s.glb" id="12_hruwc"]
+[ext_resource type="PackedScene" uid="uid://fmnj6v6fuw2k" path="res://assets/env/kenney_city-kit-suburban_20/building-type-a.glb" id="13_u64s4"]
+[ext_resource type="PackedScene" uid="uid://m0f3vchvglbx" path="res://assets/env/kenney_city-kit-suburban_20/building-type-b.glb" id="14_2dkwi"]
+[ext_resource type="PackedScene" uid="uid://da6rbcw6wm2in" path="res://assets/env/kenney_city-kit-suburban_20/building-type-c.glb" id="15_ex5lc"]
+[ext_resource type="PackedScene" uid="uid://cfof3a46fpjsi" path="res://assets/env/kenney_city-kit-suburban_20/building-type-d.glb" id="16_8xqm4"]
+[ext_resource type="PackedScene" uid="uid://c5ogjm1cxkb03" path="res://assets/env/kenney_city-kit-suburban_20/building-type-f.glb" id="17_i3mv0"]
+[ext_resource type="PackedScene" uid="uid://bs0034n5h2e0b" path="res://assets/env/kenney_city-kit-suburban_20/building-type-g.glb" id="18_wfvbx"]
+[ext_resource type="PackedScene" uid="uid://bbuww7t8tdxl6" path="res://scenes/buildings/garden.tscn" id="19_50agw"]
+[ext_resource type="PackedScene" uid="uid://cmvvjahxavx4w" path="res://assets/env/kenney_city-kit-suburban_20/fence-3x2.glb" id="20_45f3x"]
+[ext_resource type="PackedScene" uid="uid://kpdxk8w5mypr" path="res://assets/env/kenney_city-kit-suburban_20/building-type-p.glb" id="21_gcwgn"]
+[ext_resource type="PackedScene" uid="uid://b4owe27cy7pqv" path="res://assets/env/kenney_city-kit-suburban_20/building-type-o.glb" id="22_rj0ma"]
+[ext_resource type="PackedScene" uid="uid://2hpssgdgss48" path="res://assets/env/kenney_city-kit-suburban_20/building-type-l.glb" id="23_yaa4p"]
+[ext_resource type="PackedScene" uid="uid://d1p12i53c3ytx" path="res://assets/env/kenney_city-kit-suburban_20/building-type-j.glb" id="24_88qex"]
+[ext_resource type="PackedScene" uid="uid://dvum8p50c3foa" path="res://assets/env/kenney_city-kit-suburban_20/building-type-i.glb" id="25_ip1xt"]
+[ext_resource type="PackedScene" uid="uid://d2803cfl4ygf4" path="res://assets/env/kenney_city-kit-commercial_2.1/building-d.glb" id="26_fx4lb"]
+[ext_resource type="PackedScene" uid="uid://fs2nmy48aivv" path="res://assets/env/kenney_city-kit-commercial_2.1/building-f.glb" id="27_e71jf"]
+[ext_resource type="PackedScene" uid="uid://c3p8annygeitg" path="res://assets/env/kenney_city-kit-commercial_2.1/building-g.glb" id="28_qmfpv"]
+[ext_resource type="PackedScene" uid="uid://cxyn41vgnvamn" path="res://assets/env/kenney_city-kit-commercial_2.1/building-h.glb" id="29_6e0dk"]
+[ext_resource type="PackedScene" uid="uid://wxd0grdl60ko" path="res://assets/env/kenney_city-kit-commercial_2.1/building-j.glb" id="30_b60dh"]
+[ext_resource type="PackedScene" uid="uid://50v4xdw1q3a2" path="res://assets/env/kenney_city-kit-commercial_2.1/building-k.glb" id="31_qdnat"]
+[ext_resource type="PackedScene" uid="uid://c7qs7ukls7qyx" path="res://assets/env/kenney_city-kit-commercial_2.1/building-l.glb" id="32_kd07r"]
+[ext_resource type="PackedScene" uid="uid://hejvrt5nyp28" path="res://assets/env/kenney_city-kit-commercial_2.1/building-m.glb" id="33_8cv3r"]
+[ext_resource type="PackedScene" uid="uid://c06h3y3s5s0qp" path="res://assets/env/kenney_city-kit-commercial_2.1/building-i.glb" id="34_rs1nr"]
+
+[node name="AnotherCity" type="Node3D"]
+
+[node name="GroundFloor" parent="." instance=ExtResource("1_ha7a8")]
+transform = Transform3D(20, 0, 0, 0, 20, 0, 0, 0, 20, -203.10449, 0, -361.36768)
+visible = false
+
+[node name="building-a2" parent="." instance=ExtResource("2_8axqr")]
+transform = Transform3D(30, 0, 0, 0, 30, 0, 0, 0, 30, 172.16223, -0.052457333, 57.19651)
+
+[node name="building-b2" parent="." instance=ExtResource("3_apwik")]
+transform = Transform3D(30, 0, 0, 0, 30, 0, 0, 0, 30, 76.10975, -0.052457333, -17.293266)
+
+[node name="building-c2" parent="." instance=ExtResource("4_k5h5a")]
+transform = Transform3D(30, 0, 0, 0, 30, 0, 0, 0, 30, 76.10975, -0.052457333, 57.19651)
+
+[node name="building-e2" parent="." instance=ExtResource("5_ddaft")]
+transform = Transform3D(30, 0, 0, 0, 30, 0, 0, 0, 30, 76.10975, -0.052457333, 57.19651)
+
+[node name="building-f2" parent="." instance=ExtResource("6_13qam")]
+transform = Transform3D(30, 0, 0, 0, 30, 0, 0, 0, 30, -109.69525, -0.052457333, -273.11896)
+
+[node name="building-g2" parent="." instance=ExtResource("7_oa8tk")]
+transform = Transform3D(30, 0, 0, 0, 30, 0, 0, 0, 30, 260.79346, -0.05245733, -100.61629)
+
+[node name="building-c3" parent="." instance=ExtResource("8_0i2a5")]
+transform = Transform3D(30, 0, 0, 0, 30, 0, 0, 0, 30, 306.45737, -0.052457333, 199.94308)
+
+[node name="building-e3" parent="." instance=ExtResource("9_p2lc1")]
+transform = Transform3D(30, 0, 0, 0, 30, 0, 0, 0, 30, -127.33752, -0.052457333, 295.3557)
+
+[node name="building-e6" parent="." instance=ExtResource("9_p2lc1")]
+transform = Transform3D(30, 0, 0, 0, 30, 0, 0, 0, 30, 29.068245, -0.052457333, 232.01788)
+
+[node name="building-e7" parent="." instance=ExtResource("9_p2lc1")]
+transform = Transform3D(-29.999998, 0, -2.622683e-06, 0, 29.999998, 0, 2.622683e-06, 0, -29.999998, 81.88709, -0.052457333, 195.28516)
+
+[node name="building-e5" parent="." instance=ExtResource("9_p2lc1")]
+transform = Transform3D(-1.3113415e-06, 0, -29.999998, 0, 29.999998, 0, 29.999998, 0, -1.3113415e-06, -39.607376, -0.052457333, 178.16306)
+
+[node name="building-j2" parent="." instance=ExtResource("10_bxpof")]
+transform = Transform3D(30, 0, 0, 0, 30, 0, 0, 0, 30, -156.7414, -0.052457333, 20.919638)
+
+[node name="building-q2" parent="." instance=ExtResource("11_liqia")]
+transform = Transform3D(30, 0, 0, 0, 30, 0, 0, 0, 30, -32.238155, -0.052457333, -220.39268)
+
+[node name="building-s2" parent="." instance=ExtResource("12_hruwc")]
+transform = Transform3D(30, 0, 0, 0, 30, 0, 0, 0, 30, 296.07813, -0.052457333, -196.66891)
+
+[node name="building-s3" parent="." instance=ExtResource("12_hruwc")]
+transform = Transform3D(30, 0, 0, 0, 30, 0, 0, 0, 30, 91.06946, -0.052457333, -209.94289)
+
+[node name="building-s4" parent="." instance=ExtResource("12_hruwc")]
+transform = Transform3D(3.577464e-07, 0, -29.999998, 0, 29.999998, 0, 29.999998, 0, 3.577464e-07, 106.88324, -0.052457333, -60.15437)
+
+[node name="building-s7" parent="." instance=ExtResource("12_hruwc")]
+transform = Transform3D(-1.3113415e-06, 0, 29.999998, 0, 29.999998, 0, -29.999998, 0, -1.3113415e-06, 153.1568, -0.052457333, -165.28352)
+
+[node name="building-s8" parent="." instance=ExtResource("12_hruwc")]
+transform = Transform3D(-1.3113415e-06, 0, 29.999998, 0, 29.999998, 0, -29.999998, 0, -1.3113415e-06, 153.1568, -0.052457333, -117.75934)
+
+[node name="building-s5" parent="." instance=ExtResource("12_hruwc")]
+transform = Transform3D(3.577464e-07, 0, -29.999998, 0, 29.999998, 0, 29.999998, 0, 3.577464e-07, 106.88324, -0.052457333, 2.51511)
+
+[node name="building-s6" parent="." instance=ExtResource("12_hruwc")]
+transform = Transform3D(-1.3113415e-06, 0, 29.999998, 0, 29.999998, 0, -29.999998, 0, -1.3113415e-06, 106.88324, -0.052457333, 13.057644)
+
+[node name="building-type-a2" parent="." instance=ExtResource("13_u64s4")]
+transform = Transform3D(30, 0, 0, 0, 30, 0, 0, 0, 30, 44.64499, -0.052457333, 145.42789)
+
+[node name="building-type-a3" parent="." instance=ExtResource("13_u64s4")]
+transform = Transform3D(-1.3113415e-06, 0, 29.999998, 0, 29.999998, 0, -29.999998, 0, -1.3113415e-06, 1.7509689, -0.052457333, 149.94305)
+
+[node name="building-type-b2" parent="." instance=ExtResource("14_2dkwi")]
+transform = Transform3D(30, 0, 0, 0, 30, 0, 0, 0, 30, 147.09851, -0.052457333, 320.83905)
+
+[node name="building-type-b4" parent="." instance=ExtResource("14_2dkwi")]
+transform = Transform3D(30, 0, 0, 0, 30, 0, 0, 0, 30, 147.09851, -0.052457333, 241.98987)
+
+[node name="building-type-c2" parent="." instance=ExtResource("15_ex5lc")]
+transform = Transform3D(-1.3113415e-06, 0, -29.999998, 0, 29.999998, 0, 29.999998, 0, -1.3113415e-06, -109.9332, -0.052457333, -70.350685)
+
+[node name="building-type-d2" parent="." instance=ExtResource("16_8xqm4")]
+transform = Transform3D(30, 0, 0, 0, 30, 0, 0, 0, 30, 317.64087, -0.052457333, -120.218864)
+
+[node name="building-type-f2" parent="." instance=ExtResource("17_i3mv0")]
+transform = Transform3D(30, 0, 0, 0, 30, 0, 0, 0, 30, 75.84724, -0.052457333, -300.56256)
+
+[node name="building-type-g2" parent="." instance=ExtResource("18_wfvbx")]
+transform = Transform3D(30, 0, 0, 0, 30, 0, 0, 0, 30, 184.34338, -0.052457333, 305.157)
+
+[node name="Garden" parent="." instance=ExtResource("19_50agw")]
+transform = Transform3D(30, 0, 0, 0, 30, 0, 0, 0, 30, -71.805534, 0, -19.479815)
+
+[node name="Garden6" parent="." instance=ExtResource("19_50agw")]
+transform = Transform3D(30, 0, 0, 0, 30, 0, 0, 0, 30, -70.856316, 0, -107.59572)
+
+[node name="Garden7" parent="." instance=ExtResource("19_50agw")]
+transform = Transform3D(-1.3113415e-06, 0, -29.999998, 0, 29.999998, 0, 29.999998, 0, -1.3113415e-06, 98.48583, 0, -172.24637)
+
+[node name="Garden2" parent="." instance=ExtResource("19_50agw")]
+transform = Transform3D(30, 0, 0, 0, 30, 0, 0, 0, 30, 44.08586, 0, 111.03131)
+
+[node name="Garden3" parent="." instance=ExtResource("19_50agw")]
+transform = Transform3D(-1.3113415e-06, 0, 29.999998, 0, 29.999998, 0, -29.999998, 0, -1.3113415e-06, 252.93842, 0, 176.16904)
+
+[node name="Garden5" parent="." instance=ExtResource("19_50agw")]
+transform = Transform3D(-1.3113415e-06, 0, 29.999998, 0, 29.999998, 0, -29.999998, 0, -1.3113415e-06, 305.02393, 0, 176.16904)
+
+[node name="Garden4" parent="." instance=ExtResource("19_50agw")]
+transform = Transform3D(-1.3113415e-06, 0, 29.999998, 0, 29.999998, 0, -29.999998, 0, -1.3113415e-06, 252.93842, 0, 197.22488)
+
+[node name="fence-3x22" parent="." instance=ExtResource("20_45f3x")]
+transform = Transform3D(30, 0, 0, 0, 30, 0, 0, 0, 30, 41.96197, -0.052457333, 149.46754)
+
+[node name="building-type-p2" parent="." instance=ExtResource("21_gcwgn")]
+transform = Transform3D(30, 0, 0, 0, 30, 0, 0, 0, 30, 141.09573, -0.052457333, 164.64288)
+
+[node name="building-type-o2" parent="." instance=ExtResource("22_rj0ma")]
+transform = Transform3D(30, 0, 0, 0, 30, 0, 0, 0, 30, -38.377384, -0.052457333, -162.89644)
+
+[node name="building-type-l2" parent="." instance=ExtResource("23_yaa4p")]
+transform = Transform3D(30, 0, 0, 0, 30, 0, 0, 0, 30, -44.242764, -0.052457333, 135.43675)
+
+[node name="building-type-j2" parent="." instance=ExtResource("24_88qex")]
+transform = Transform3D(0.22933246, 0, 29.999123, 0, 29.999998, 0, -29.999123, 0, 0.22933246, -0.5503149, -0.052457333, 187.86317)
+
+[node name="building-type-i2" parent="." instance=ExtResource("25_ip1xt")]
+transform = Transform3D(-29.999157, 0, -0.22462133, 0, 29.999998, 0, 0.22462133, 0, -29.999157, 37.66053, -0.052457333, 190.35344)
+
+[node name="building-type-b3" parent="." instance=ExtResource("14_2dkwi")]
+transform = Transform3D(30, 0, 0, 0, 30, 0, 0, 0, 30, 226.99236, -0.052457333, -0.7979431)
+
+[node name="building-a3" parent="." instance=ExtResource("2_8axqr")]
+transform = Transform3D(0.61204344, 0, 29.993753, 0, 29.999998, 0, -29.993753, 0, 0.61204344, -65.22356, -0.052457333, -164.79941)
+
+[node name="building-b3" parent="." instance=ExtResource("3_apwik")]
+transform = Transform3D(30, 0, 0, 0, 30, 0, 0, 0, 30, 30.325354, -0.052457333, -162.19731)
+
+[node name="building-c4" parent="." instance=ExtResource("4_k5h5a")]
+transform = Transform3D(30, 0, 0, 0, 30, 0, 0, 0, 30, 64.16622, -0.052457333, -161.96356)
+
+[node name="building-d2" parent="." instance=ExtResource("26_fx4lb")]
+transform = Transform3D(30, 0, 0, 0, 30, 0, 0, 0, 30, -78.83601, -0.052457333, -220.04886)
+
+[node name="building-e4" parent="." instance=ExtResource("5_ddaft")]
+transform = Transform3D(-29.999998, 0, 2.622683e-06, 0, 29.999998, 0, -2.622683e-06, 0, -29.999998, 34.632664, -0.052457333, -208.59431)
+
+[node name="building-f3" parent="." instance=ExtResource("27_e71jf")]
+transform = Transform3D(0.3466146, 0, -29.997995, 0, 29.999998, 0, 29.997995, 0, 0.3466146, -107.709335, -0.052457333, -121.71593)
+
+[node name="building-g3" parent="." instance=ExtResource("28_qmfpv")]
+transform = Transform3D(30, 0, 0, 0, 30, 0, 0, 0, 30, 147.64592, -0.052457333, -67.39348)
+
+[node name="building-h2" parent="." instance=ExtResource("29_6e0dk")]
+transform = Transform3D(30, 0, 0, 0, 30, 0, 0, 0, 30, -57.69066, -0.05260992, -70.708305)
+
+[node name="building-j3" parent="." instance=ExtResource("30_b60dh")]
+transform = Transform3D(30, 0, 0, 0, 30, 0, 0, 0, 30, -102.301895, -0.052457333, 45.298553)
+
+[node name="building-k2" parent="." instance=ExtResource("31_qdnat")]
+transform = Transform3D(-1.3113415e-06, 0, -29.999996, 0, 29.999998, 0, 29.999996, 0, -1.3113415e-06, -106.198135, -0.052457333, -165.91003)
+
+[node name="building-l2" parent="." instance=ExtResource("32_kd07r")]
+transform = Transform3D(30, 0, 0, 0, 30, 0, 0, 0, 30, 1.450489, -0.052457333, 38.79216)
+
+[node name="building-m2" parent="." instance=ExtResource("33_8cv3r")]
+transform = Transform3D(30, 0, 0, 0, 30, 0, 0, 0, 30, 2.3503456, -0.052457333, 92.7169)
+
+[node name="building-i2" parent="." instance=ExtResource("34_rs1nr")]
+transform = Transform3D(1.4220841, 0, 29.966274, 0, 29.999998, 0, -29.966274, 0, 1.4220841, -115.93474, -0.052457333, -29.97836)

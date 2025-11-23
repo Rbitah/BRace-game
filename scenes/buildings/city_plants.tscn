@@ -1,0 +1,7 @@
+[gd_scene load_steps=2 format=3 uid="uid://bptxbj4tjgkky"]
+
+[ext_resource type="PackedScene" uid="uid://clh07i4cx5yjs" path="res://assets/env/kenney_city-kit-suburban_20/planter.glb" id="1_hyuru"]
+
+[node name="CityPlants" type="Node3D"]
+
+[node name="planter2" parent="." instance=ExtResource("1_hyuru")]

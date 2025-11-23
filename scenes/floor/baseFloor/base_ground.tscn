@@ -1,0 +1,76 @@
+[gd_scene load_steps=2 format=3 uid="uid://8wymad7a5kq3"]
+
+[ext_resource type="PackedScene" uid="uid://cb2kekb25dy7q" path="res://scenes/floor/baseFloor/base_floor.tscn" id="1_lcj47"]
+
+[node name="BaseGround" type="Node3D"]
+
+[node name="BaseFloor" parent="." instance=ExtResource("1_lcj47")]
+
+[node name="BaseFloor4" parent="." instance=ExtResource("1_lcj47")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.9826722, 0, 0)
+
+[node name="BaseFloor5" parent="." instance=ExtResource("1_lcj47")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.9826722, 0, 0.9240056)
+
+[node name="BaseFloor6" parent="." instance=ExtResource("1_lcj47")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.983, 0, 1.542)
+
+[node name="BaseFloor2" parent="." instance=ExtResource("1_lcj47")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.9847474)
+
+[node name="BaseFloor3" parent="." instance=ExtResource("1_lcj47")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 1.5420847)
+
+[node name="BaseFloor7" parent="." instance=ExtResource("1_lcj47")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.9155807, 0, 0)
+
+[node name="BaseFloor8" parent="." instance=ExtResource("1_lcj47")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.898253, 0, 0)
+
+[node name="BaseFloor9" parent="." instance=ExtResource("1_lcj47")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.898253, 0, 0.9240056)
+
+[node name="BaseFloor10" parent="." instance=ExtResource("1_lcj47")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.8985808, 0, 1.542)
+
+[node name="BaseFloor11" parent="." instance=ExtResource("1_lcj47")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.9155807, 0, 0.9847474)
+
+[node name="BaseFloor12" parent="." instance=ExtResource("1_lcj47")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.9155807, 0, 1.5420847)
+
+[node name="BaseFloor13" parent="." instance=ExtResource("1_lcj47")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 2.5141997)
+
+[node name="BaseFloor14" parent="." instance=ExtResource("1_lcj47")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.9826722, 0, 2.5141997)
+
+[node name="BaseFloor15" parent="." instance=ExtResource("1_lcj47")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.9826722, 0, 3.4382052)
+
+[node name="BaseFloor16" parent="." instance=ExtResource("1_lcj47")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.983, 0, 4.0562)
+
+[node name="BaseFloor17" parent="." instance=ExtResource("1_lcj47")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 3.4989471)
+
+[node name="BaseFloor18" parent="." instance=ExtResource("1_lcj47")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 4.0562844)
+
+[node name="BaseFloor19" parent="." instance=ExtResource("1_lcj47")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.9155807, 0, 2.5141997)
+
+[node name="BaseFloor20" parent="." instance=ExtResource("1_lcj47")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.898253, 0, 2.5141997)
+
+[node name="BaseFloor21" parent="." instance=ExtResource("1_lcj47")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.898253, 0, 3.4382052)
+
+[node name="BaseFloor22" parent="." instance=ExtResource("1_lcj47")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.8985808, 0, 4.0562)
+
+[node name="BaseFloor23" parent="." instance=ExtResource("1_lcj47")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.9155807, 0, 3.4989471)
+
+[node name="BaseFloor24" parent="." instance=ExtResource("1_lcj47")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.9155807, 0, 4.0562844)

@@ -1,0 +1,16 @@
+[gd_scene load_steps=4 format=3 uid="uid://cmtvba8gs8i02"]
+
+[ext_resource type="Script" uid="uid://f4tjf36s1ljx" path="res://scripts/cars/aicar_new.gd" id="1_hqwgw"]
+[ext_resource type="PackedScene" uid="uid://dvxicdfya2k1b" path="res://assets/playerCars/taxi.glb" id="2_3yt51"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_vu1bn"]
+size = Vector3(1.3014832, 1.4722137, 2.7213135)
+
+[node name="AiCarRaceThree" type="CharacterBody3D" groups=["ai_cars"]]
+script = ExtResource("1_hqwgw")
+
+[node name="taxi" parent="." instance=ExtResource("2_3yt51")]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.003982544, 0.73841697, -0.042541504)
+shape = SubResource("BoxShape3D_vu1bn")
